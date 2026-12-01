@@ -1,0 +1,1416 @@
+{
+  "metadata": {
+    "comparison_date": "2026-01-31T16:20:43.490622",
+    "total_questions": 42,
+    "ground_truth_source": "GPT-5",
+    "systems_compared": [
+      "GraphRAG",
+      "Naive RAG"
+    ]
+  },
+  "results": [
+    {
+      "question_index": 1,
+      "question": "How many people have Python programming skills?",
+      "category": "counting",
+      "ground_truth": "20",
+      "graphrag": {
+        "answer": "There are 10 people in the database who have Python programming skills.",
+        "cypher_query": "",
+        "execution_time": 5.339988470077515,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": true,
+          "numerical_accuracy": false,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided CV context, **four people** have Python programming skills:\n\n1. First CV: Python — Advanced\n2. Third CV: Python — Expert\n3. Fourth CV: Python — Intermediate\n4. (Assuming \"Python\" is listed under the first CV, second entry refers to Python as well.)\n\nSo, there are **at least 4 individuals** with Python skills.",
+        "chunks_retrieved": 5,
+        "execution_time": 1.969886064529419,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": true,
+          "numerical_accuracy": false,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 2,
+      "question": "How many people have worked at Google?",
+      "category": "counting",
+      "ground_truth": "Zero",
+      "graphrag": {
+        "answer": "There are 0 people in the database who have worked at Google.",
+        "cypher_query": "",
+        "execution_time": 4.075341701507568,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, there is no information indicating that anyone has worked at Google. The context mentions Google Cloud certifications and experience working with Google Cloud Platform (GCP), but there is no mention of employment at Google. Therefore, I cannot determine that anyone has worked at Google from the context.",
+        "chunks_retrieved": 5,
+        "execution_time": 1.7144546508789062,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 3,
+      "question": "What is the total number of people with AWS certifications?",
+      "category": "counting",
+      "ground_truth": "16",
+      "graphrag": {
+        "answer": "There are 6 people in the database with AWS certifications.",
+        "cypher_query": "",
+        "execution_time": 3.2059366703033447,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": true,
+          "numerical_accuracy": false,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, the total number of people with AWS certifications is **one**:\n\n- One individual holds an \"AWS Certified Solutions Architect — Associate (Issued 2020)\".\n- Another individual is currently preparing for the AWS Certified Solutions Architect, but has not completed it yet.\n- One individual is a beginner in AWS but does not list an AWS certification.\n\nTherefore, **1 person** has an AWS certification.",
+        "chunks_retrieved": 5,
+        "execution_time": 1.5329113006591797,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": true,
+          "numerical_accuracy": false,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 4,
+      "question": "How many people have Master's degrees?",
+      "category": "counting",
+      "ground_truth": "One",
+      "graphrag": {
+        "answer": "There are 0 people in the database who have Master's degrees.",
+        "cypher_query": "",
+        "execution_time": 3.0060110092163086,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, only one person has a Master's degree:\n\n- M.Sc. in Data Science — Riverstone University (2014–2016)\n\nAll other listed educations are Bachelor's degrees.\n\n**Estimated number of people with Master's degrees: 1**",
+        "chunks_retrieved": 5,
+        "execution_time": 1.462977647781372,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 5,
+      "question": "How many people are located in New Katie?",
+      "category": "counting",
+      "ground_truth": "One",
+      "graphrag": {
+        "answer": "There is 1 person in the database located in New Katie.",
+        "cypher_query": "",
+        "execution_time": 3.992992877960205,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the context provided:\n\n- Shannon White is located in New Katie (multiple work experiences mention New Katie, and education is from Mariner State University, New Katie).\n- There is no information indicating that Antonio Kelly is located in New Katie; Antonio is listed as being in Bassshire.\n\n**Estimated number of people located in New Katie: 1 (Shannon White)**.",
+        "chunks_retrieved": 5,
+        "execution_time": 1.4409396648406982,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 6,
+      "question": "How many people have both Docker and Kubernetes skills?",
+      "category": "counting",
+      "ground_truth": "25",
+      "graphrag": {
+        "answer": "There are 7 people in the database who have both Docker and Kubernetes skills.",
+        "cypher_query": "",
+        "execution_time": 4.535501956939697,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": true,
+          "numerical_accuracy": false,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, **three people** have both Docker and Kubernetes skills:\n\n1. The first CV lists Docker and Kubernetes (Certified Kubernetes Administrator).\n2. The second CV lists Docker and Kubernetes (Certified experience, CKA certification).\n3. The third CV lists Kubernetes (Advanced) and Docker (Advanced).\n\nTherefore, the answer is:  \n**Three people have both Docker and Kubernetes skills.**",
+        "chunks_retrieved": 5,
+        "execution_time": 1.3884198665618896,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": true,
+          "numerical_accuracy": false,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 7,
+      "question": "List all people who have both React and Node.js skills",
+      "category": "filtering",
+      "ground_truth": "Shannon White, Antonio Kelly, Susan Lee, Susan Day, Joanne Murphy, Kimberly Young, Kristen Adams, Amy Patton, Lindsey Norris, Carly Todd",
+      "graphrag": {
+        "answer": "The people who have both React and Node.js skills are:\n- Antonio Kelly\n- Susan Day\n- Amy Patton",
+        "cypher_query": "",
+        "execution_time": 3.9546384811401367,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": true,
+          "numerical_accuracy": null,
+          "completeness_score": 0.15789473684210525,
+          "quality_score": 0.15789473684210525
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, the following people have both React and Node.js skills:\n\n1. Person with these skills:\n   - Programming & Languages: JavaScript — Expert, Node.js — Intermediate\n   - Frontend & Frameworks: Angular — Advanced, React — Intermediate\n\n2. Person with these skills:\n   - Stack: Node.js (Intermediate), TypeScript (Intermediate), Redis (Intermediate), Docker (Intermediate), Kubernetes (Advanced)\n   - Skills: Languages: TypeScript (Advanced), JavaScript (Advanced), Java (Intermediate), Go (Intermediate)\n   - Front-end / Frameworks: React (Intermediate)\n\nThese are the two individuals in the context who list both React and Node.js skills. Other profiles mention either React or Node.js, but not both together.",
+        "chunks_retrieved": 5,
+        "execution_time": 2.1234052181243896,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 8,
+      "question": "Find all developers with more than 5 years of Python experience",
+      "category": "filtering",
+      "ground_truth": "Shannon White, Belinda Campbell, Mark Burns, Blake Kane, Pamela Stevenson",
+      "graphrag": {
+        "answer": "I’m unable to determine that from the graph right now — I don’t have a retrieved result for “developers with >5 years of Python experience.”\n\nIf you’d like, I can run a Cypher query to get names and their Python years. Example query I would run:\n\nMATCH (p:Person)-[:HAS_SKILL|:HAS_TECHNOLOGY]->(s)\nWHERE toLower(s.id) = 'python' AND s.years_experience IS NOT NULL AND toInteger(s.years_experience) > 5\nRETURN p.id AS name, s.years_experience AS python_years\nORDER BY toInteger(s.years_experience) DESC\n\nShall I run that query?",
+        "cypher_query": "",
+        "execution_time": 33.48209762573242,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the context provided, the following developers can be identified as having more than 5 years of Python experience:\n\n1. Developer with the following details:\n   - Education: Bachelor of Science in Computer Science, Mirandatown Institute of Technology — 2008–2012\n   - Python — Advanced (daily usage on production systems)\n   The graduation year of 2012 implies more than 5 years of professional experience, assuming consistent Python use.\n\n2. Developer with the following details:\n   - Software Engineer — Blue Harbor Analytics, Boston, MA (August 2017 – May 2021)\n   - Python — Expert (used for production-grade backend services, data engineering, testing, and ML tooling)\n   - Previous position at Greenbyte Solutions, from July 2014 – July 2017\n   This developer has at least 7 years of continuous Python-related work experience (from 2014 to at least 2021).\n\nFor other developers, either the skill level (Intermediate, Beginner) or the context does not clearly indicate more than 5 years of Python experience.\n\n**Summary of developers with more than 5 years of Python experience:**\n- Developer from Mirandatown Institute of Technology (Python — Advanced, graduated in 2012)\n- Developer from Blue Harbor Analytics & Greenbyte Solutions (Python — Expert, work history from 2014-2021)\n\nIf you need the specific names and cannot determine them from this context, please let me know.",
+        "chunks_retrieved": 5,
+        "execution_time": 3.0205490589141846,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 9,
+      "question": "Show me people who have AWS certifications and work with cloud technologies",
+      "category": "filtering",
+      "ground_truth": "Antonio Kelly, Joanne Murphy, Mary Ellis, Daniel Barron, Rebecca Smith, Mark Burns, Belinda Campbell, Becky Watson, Casey Hebert",
+      "graphrag": {
+        "answer": "There are 4 people who have AWS certifications and work with cloud-related technologies:\n\n- Antonio Kelly  \n  - AWS certification(s): \"Aws Certified Solutions Architect — Associate\"  \n  - Cloud technologies/skills: \"Aws Certified Solutions Architect — Associate\", \"Kubernetes\", \"Docker\"\n\n- Joanne Murphy  \n  - AWS certification(s): \"Aws Certified Solutions Architect\"  \n  - Cloud technologies/skills: \"Aws Certified Solutions Architect\", \"Kubernetes\", \"Aws\", \"Docker\"\n\n- Mark Burns  \n  - AWS certification(s): \"Aws Certified Solutions Architect\"  \n  - Cloud technologies/skills: \"Aws Certified Solutions Architect\", \"Aws\"\n\n- Steven Perez  \n  - AWS certification(s): \"Aws Certified Solutions Architect — Professional\"  \n  - Cloud technologies/skills: \"Aws Certified Solutions Architect — Professional\", \"Docker\"",
+        "cypher_query": "",
+        "execution_time": 15.72761607170105,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": true,
+          "numerical_accuracy": null,
+          "completeness_score": 0.16666666666666666,
+          "quality_score": 0.16666666666666666
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, here are the people who have AWS certifications and work with cloud technologies:\n\n---\n\n**Person 1**  \n- **Certification:** AWS Certified Solutions Architect — Associate (Issued 2022)  \n- **Cloud technologies:**  \n  - AWS services (EC2, ECS, S3)  \n  - GCP experience  \n  - Basic Azure deployment experience  \n- **Other Relevant Details:**  \n  - Containerization (Docker), Kubernetes basics, CI/CD pipelines\n\n---\n\n**Person 2**  \n- **Certification:** AWS Certified Solutions Architect — Associate (Issued 2020)  \n- **Cloud technologies:**  \n  - Git, Docker, Kubernetes (Certified experience)  \n  - Machine Learning, basic model deployment  \n  - System design, performance tuning, observability\n\n---\n\n**Person 3**  \n- **Certification:** AWS Certified Solutions Architect — Professional (active)  \n- **Cloud technologies:**  \n  - Docker — Advanced  \n  - Jenkins — Intermediate  \n  - AWS / GCP (cloud architecture patterns) (certified)  \n\n---\n\n**Summary:**  \nAll three individuals above have AWS certifications and actively work with cloud technologies such as AWS, GCP, Docker, Kubernetes, and Azure. If you need more detailed breakdowns or if you want to see others (with different certifications), let me know!",
+        "chunks_retrieved": 5,
+        "execution_time": 2.2698004245758057,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 10,
+      "question": "Find all people who studied Computer Science and have industry experience",
+      "category": "filtering",
+      "ground_truth": "Shannon White, Antonio Kelly, Susan Lee, Janet Malone, Susan Day, John Williams, Joanne Murphy, William Beck, Barbara Garcia, Richard Savage, Jonathan Watson, Kimberly Young, Allison Petty, Megan Johnson, Kristen Adams, Steven Perez, Mary Ellis, Amy Patton, Daniel Barron, Pamela Stevenson, Robert Dean, Rebecca Smith, Mark Burns, Belinda Campbell, Blake Kane, Becky Watson, Michelle Pollard, Lindsey Norris, Carly Todd, Casey Hebert",
+      "graphrag": {
+        "answer": "There are 10 people who studied Computer Science and have industry experience:\n\n- Antonio Kelly  \n  - University: University Of Westbridge (Bachelor of Science in Computer Science)  \n  - Companies worked at: Various Clients; Crescent Dataworks; Blueharbor Labs\n\n- Susan Lee  \n  - University: University Of Eastbridge (Bachelor of Science in Computer Science)  \n  - Companies worked at: Harborpay Solutions; Nimbus Retail; Northstar Analytics\n\n- Susan Day  \n  - University: State University Of Northland (Bachelor of Science in Computer Science)  \n  - Companies worked at: Cloudline Interactive; Meridian Data Systems; Chaneyton Labs\n\n- John Williams  \n  - University: University Of West Lance (Bachelor of Science in Computer Science)  \n  - Companies worked at: Bluefin Mobile; Aether Labs; Northridge Payments; Cascade Systems\n\n- Joanne Murphy  \n  - University: Port Calebfurt University (BSc (Hons) Computer Science)  \n  - Companies worked at: Meridian Payments; Novacart; Harborchat\n\n- William Beck  \n  - University: University Of New Avalon (B.Sc. in Computer Science)  \n  - Companies worked at: Harborbyte Labs; Meridian Payments; Bluepine Solutions\n\n- Barbara Garcia  \n  - University: State University Of Johnsonberg (Bachelor of Science in Computer Science)  \n  - Companies worked at: Blue Harbor Labs; North Ridge Payments; Johnsonberg Tech Collective\n\n- Richard Savage  \n  - University: University Of Lake Melissa (Bachelor of Science in Computer Science)  \n  - Companies worked at: Skyline Commerce; Aurora Media Labs; Northbridge Analytics\n\n- Jonathan Watson  \n  - University: Pennfield University (Bachelor of Science in Computer Science)  \n  - Companies worked at: North Ridge Systems; Meridian Labs; Bluebox Payments\n\n- Kimberly Young  \n  - University: University Of Port Rebecca (Bachelor of Science in Computer Science)  \n  - Companies worked at: Cedarline Labs; Mosaic Payments; Northbridge Systems",
+        "cypher_query": "",
+        "execution_time": 15.082784414291382,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": true,
+          "numerical_accuracy": null,
+          "completeness_score": 0.1724137931034483,
+          "quality_score": 0.1724137931034483
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, all listed individuals have a Bachelor of Science in Computer Science from various universities. Although explicit \"industry experience\" (such as job titles or company names) is not directly mentioned in the provided excerpts, there are strong indications of practical, real-world engineering and technical involvement—such as:\n\n- Organizing engineering group events, writing internal post-mortems, and improvement plans\n- Advanced/Expert use of industry tools and technologies (e.g., Kubernetes, Docker, Jenkins, Google Cloud, AWS)\n- Active certifications relevant to industry roles (CKA, Google Cloud Professional, AWS Certified Solutions Architect, Docker Certified Associate)\n- Contributions to open-source libraries and speaking at tech meetups\n- Mentoring junior engineers and involvement in onboarding processes\n- Skills in DevOps, CI/CD pipelines, microservices, monitoring, infrastructure as code, and cloud architecture\n\nTherefore, all the following individuals studied Computer Science and exhibit evidence of industry experience:\n\n1. Graduate from State University of Johnfort  \n2. Graduate from University of Westhaven  \n3. Graduate from University of Port Rebecca  \n4. Graduate from Riverview State University  \n5. Graduate from University of West Lance  \n\nIf you require names, they are not provided in the context—only their education, skills, projects, and activities.",
+        "chunks_retrieved": 5,
+        "execution_time": 3.360903739929199,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": true,
+          "numerical_accuracy": null,
+          "completeness_score": 0.017241379310344827,
+          "quality_score": 0.017241379310344827
+        }
+      }
+    },
+    {
+      "question_index": 11,
+      "question": "List people who worked at both startups and large companies",
+      "category": "filtering",
+      "ground_truth": "Shannon White, Susan Lee, John Williams, Joanne Murphy, Janet Malone, Kimberly Young, Blake Kane, Carly Todd, Casey Hebert, Lindsey Norris",
+      "graphrag": {
+        "answer": "I can’t determine that from the graph as-is because companies in the schema don’t have an explicit “size” or “type” property (there’s a Company.project_type field but it may not be populated or used for startup/large classification). Without a defined way to classify a company as a “startup” versus a “large company,” I can’t reliably list people who worked at both.\n\nIf you want, I can run one of these approaches — tell me which you prefer:\n- Use Company.project_type to detect startups and large firms (if that field contains those labels). Example query I would run:\n  MATCH (p:Person)-[:WORKED_AT]->(c:Company)\n  WHERE toLower(c.project_type) CONTAINS 'startup'\n  WITH p, collect(distinct c.id) AS startups\n  MATCH (p)-[:WORKED_AT]->(c2:Company)\n  WHERE toLower(c2.project_type) CONTAINS 'large'\n  WITH p, startups, collect(distinct c2.id) AS larges\n  WHERE size(startups) > 0 AND size(larges) > 0\n  RETURN p.id AS name, startups, larges\n- Use keyword rules on company names (for example: treat company names containing \"Labs\", \"Ventures\", \"Inc\", or \"LLC\" as startups or vice versa). I can build and run a query with whatever keyword rules you specify.\n- Or provide a list of company IDs you consider “startups” and another list for “large companies” and I’ll find people who worked at at least one from each list.\n\nWhich approach should I use?",
+        "cypher_query": "",
+        "execution_time": 23.65678858757019,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, I cannot determine the names of specific people or see any explicit mention of large company experience or startup experience for any individual. The context describes achievements, technologies used, and interests but does not provide company names (besides Cedarline Labs, which appears to be a startup or SMB-focused company) nor indicates tenure at large companies.\n\n**Limitation:**  \nThere is not enough information in the provided context to list people who worked at both startups and large companies.",
+        "chunks_retrieved": 5,
+        "execution_time": 1.598074197769165,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 12,
+      "question": "Find all senior developers with leadership experience",
+      "category": "filtering",
+      "ground_truth": "Shannon White, Antonio Kelly, Susan Lee, Janet Malone DVM, Susan Day, John Williams, Joanne Murphy, William Beck, Barbara Garcia, Richard Savage, Kimberly Young, Allison Petty, Megan Johnson, Kristen Adams, Steven Perez, Mary Ellis, Amy Patton, Daniel Barron, Pamela Stevenson, Robert Dean, Rebecca Smith, Mark Burns, Belinda Campbell, Blake Kane, Becky Watson, Michelle Pollard, Lindsey Norris, Carly Todd, Casey Hebert",
+      "graphrag": {
+        "answer": "There are 5 people who are senior developers and also have leadership experience:\n\n- Amy Patton  \n  - Senior developer title(s): Senior Data Engineer  \n  - Leadership title(s): Lead Backend Engineer\n\n- Belinda Campbell  \n  - Senior developer title(s): Senior Backend Engineer  \n  - Leadership title(s): Lead Software Engineer\n\n- John Williams  \n  - Senior developer title(s): Senior Backend Engineer  \n  - Leadership title(s): Lead Backend Engineer; Principal Software Engineer\n\n- Mark Burns  \n  - Senior developer title(s): Senior Software Engineer  \n  - Leadership title(s): Lead Backend Engineer\n\n- Rebecca Smith  \n  - Senior developer title(s): Senior Machine Learning Engineer  \n  - Leadership title(s): Backend Developer / Engineering Lead",
+        "cypher_query": "",
+        "execution_time": 12.414695501327515,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": true,
+          "numerical_accuracy": null,
+          "completeness_score": 0.08620689655172414,
+          "quality_score": 0.08620689655172414
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, here are the senior developers with leadership experience:\n\n1. **Unnamed Candidate (CV 1)**\n   - Mentored and promoted 4 engineers to senior-level roles over 3 years through structured mentorship and ownership of projects.\n   - Experience in mentoring, code reviews, and technical leadership is mentioned.\n   - Led backend architecture and implementation for major projects.\n\n2. **Robert Dean**\n   - Writes clear documentation, mentors teammates, and drives deployment automation.\n   - Comfortable leading small teams or working as a solo contributor on full-stack backend features.\n   - Holds a \"Senior Backend Engineer\" title at Northbridge Analytics.\n\n**Summary:**  \nBoth the unnamed candidate from the first CV and Robert Dean are senior developers with clear leadership and mentoring experience. They have led teams, mentored engineers, or held senior positions where technical leadership was required.",
+        "chunks_retrieved": 5,
+        "execution_time": 1.8886339664459229,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": true,
+          "numerical_accuracy": null,
+          "completeness_score": 0.017241379310344827,
+          "quality_score": 0.017241379310344827
+        }
+      }
+    },
+    {
+      "question_index": 13,
+      "question": "What is the average years of experience across all candidates?",
+      "category": "aggregation",
+      "ground_truth": "9.07",
+      "graphrag": {
+        "answer": "The average years of experience across all candidates is approximately 8.81 years, calculated from 26 people in the database.",
+        "cypher_query": "",
+        "execution_time": 4.283137559890747,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": true,
+          "numerical_accuracy": true,
+          "completeness_score": 0.0,
+          "quality_score": 0.9713340683572216
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, here are details for each candidate where experience duration can be estimated:\n\n**Candidate 1 (Cascade Systems Principal Software Engineer):**\n- Bachelor’s degree completed in 2014.\n- Current role: Jan 2024 – Present as Principal Software Engineer.\n- No explicit listing of jobs before Jan 2024, but the person graduated in 2014.\n- Assuming they started working after graduation: 2014 to 2024 = 10 years of experience.\n\n**Candidate 2 (Data/ML & DevOps Focused, with M.Sc. completed in 2016):**\n- B.Sc. completed in 2014.\n- M.Sc. completed in 2016.\n- Context of several years of engineering (mentoring junior engineers promoted in two years; but no clear job timeline).\n- If we assume work started after B.Sc., but potentially after M.Sc. (as often happens):\n    - If from 2014: 2024 – 2014 = 10 years\n    - If from 2016: 2024 – 2016 = 8 years\n- Given the strong experience and mention of mentees promoted over two years, likely in industry for nearly the full decade.\n- Conservative estimate: 10 years of professional experience.\n\n**How many candidates?**\n- The context describes two candidates.\n\n**Average years of experience:**\n- Candidate 1: 10 years\n- Candidate 2: 10 years\n\n**Calculation:**\n(10 + 10) / 2 = **10 years**\n\n**Conclusion:**  \nThe average years of professional experience across the candidates described in the context is **10 years**.",
+        "chunks_retrieved": 5,
+        "execution_time": 3.867453098297119,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": true,
+          "numerical_accuracy": false,
+          "completeness_score": 0.0,
+          "quality_score": 0.11025358324145529
+        }
+      }
+    },
+    {
+      "question_index": 14,
+      "question": "What is the most common programming language skill?",
+      "category": "aggregation",
+      "ground_truth": "Java (Advanced/Expert level appears in 23 CVs)",
+      "graphrag": {
+        "answer": "I can’t retrieve that exact result right now — the query didn’t return a value.\n\nIf you’d like, I can run a query to find the most common programming language skill among people (e.g., Python, Java, JavaScript, C#, C++, Ruby, Go, PHP, TypeScript, Rust, Scala, Kotlin) and return the language name and the count of people who list it. Shall I run that query?",
+        "cypher_query": "",
+        "execution_time": 26.781928539276123,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, the most common programming language skill is **Java**. It is mentioned as a skill across multiple CVs, often at an advanced or expert level. Other common languages like JavaScript and Python are present, but Java appears most frequently in the listed skill sets.",
+        "chunks_retrieved": 5,
+        "execution_time": 1.4340200424194336,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 15,
+      "question": "What is the average number of skills per person?",
+      "category": "aggregation",
+      "ground_truth": "14.3",
+      "graphrag": {
+        "answer": "There are 30 people with at least one skill or technology. Across those people there are 317 distinct skill/technology links. The average number of distinct skills/technologies per person is approximately 10.57.",
+        "cypher_query": "",
+        "execution_time": 8.292118072509766,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": true,
+          "numerical_accuracy": false,
+          "completeness_score": 0.0,
+          "quality_score": 0
+        }
+      },
+      "naive_rag": {
+        "answer": "Based solely on the provided CV context, I can estimate the number of skills per person by counting individual skill entries for each CV segment visible.\n\nLet's enumerate them for each person (based on clear separations in the skill lists):\n\n**Person 1 (Java, JavaScript, Node.js, MySQL, MongoDB, PostgreSQL, Git, Docker, REST APIs, WebSockets, Prometheus/Grafana, CI/CD, Performance tuning, API design, system observability, mentoring and code reviews):**\n- Languages: Java, JavaScript, Node.js (3)\n- Databases: MySQL, MongoDB, PostgreSQL (3)\n- Tools & Practices: Git, Docker, REST APIs, WebSockets, Prometheus/Grafana, CI/CD (6)\n- Other: Performance tuning, API design, system observability, mentoring and code reviews (4)\n- **Total:** 3 + 3 + 6 + 4 = **16 skills**\n\n---\n\n**Person 2 (C++, Python, TypeScript, JavaScript, Rust, Django, FastAPI, Angular, MongoDB, Kubernetes, DevOps, Git):**\n- Programming Languages: C++, Python, TypeScript, JavaScript, Rust (5)\n- Frameworks & Libraries: Django, FastAPI, Angular (3)\n- Databases & Storage: MongoDB (1)\n- DevOps & Platform: Kubernetes, DevOps, Git (3)\n- **Total:** 5 + 3 + 1 + 3 = **12 skills**\n\n---\n\n**Person 3 (JavaScript, Node.js, Go, Java, Angular, React, AWS):**\n- Programming & Languages: JavaScript, Node.js, Go, Java (4)\n- Frontend & Frameworks: Angular, React (2)\n- Cloud, Containers & DevOps: AWS (1)\n- **Total:** 4 + 2 + 1 = **7 skills**\n\n---\n\n**Person 4 (Java, Python, TypeScript, Angular, Vue.js, Flask, FastAPI, PostgreSQL, Redis, Microservices, Kubernetes, Docker, CI/CD, AWS, Microsoft Azure, Machine Learning, RESTful API design, performance tuning, test-driven development, mentoring and technical leadership):**\n- Programming & Frameworks: Java, Python, TypeScript, Angular, Vue.js, Flask, FastAPI (7)\n- Data & Storage: PostgreSQL, Redis (2)\n- Architecture & DevOps: Microservices, Kubernetes, Docker, CI/CD (4)\n- Cloud & Platforms: AWS, Microsoft Azure (2)\n- Machine Learning: Machine Learning (1)\n- Other: RESTful API design, performance tuning, test-driven development, mentoring and technical leadership (4)\n- **Total:** 7 + 2 + 4 + 2 + 1 + 4 = **20 skills**\n\n---\n\n**Person 5 (FastAPI, Node.js, MongoDB, Redis, Machine Learning, Kubernetes, Docker, Terraform, CI/CD, monitoring):**\n- Backend: FastAPI, Node.js (2)\n- Databases & Caching: MongoDB, Redis (2)\n- Machine Learning & Data: Machine Learning (1)\n- DevOps & Infrastructure: DevOps (which here includes Kubernetes, Docker, Terraform, CI/CD, monitoring as per description, so I'll count those as individual skills): Kubernetes, Docker, Terraform, CI/CD, monitoring (5)\n- **Total:** 2 + 2 + 1 + 5 = **10 skills**\n\n---\n\n**Estimate the average:**\nTotal skills = 16 + 12 + 7 + 20 + 10 = **65 skills**  \nTotal persons = **5**\n\n**Average number of skills per person:**  \n65 skills ÷ 5 persons = **13 skills per person**\n\n**Conclusion:**  \nBased on the context provided, the **average number of skills per person is approximately 13**.",
+        "chunks_retrieved": 5,
+        "execution_time": 6.245718240737915,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": true,
+          "numerical_accuracy": false,
+          "completeness_score": 0.0,
+          "quality_score": 0.0699300699300699
+        }
+      }
+    },
+    {
+      "question_index": 16,
+      "question": "Which city has the most candidates?",
+      "category": "aggregation",
+      "ground_truth": "Port Paula",
+      "graphrag": {
+        "answer": "There is a ten-way tie — the following cities each have 1 candidate (this is the highest count in the database):\n\n- Bassshire — 1 person\n- Angelaton — 1 person\n- Port Paula — 1 person\n- Chaneyton — 1 person\n- West Lance — 1 person\n- Port Calebfurt — 1 person\n- Port Jessica — 1 person\n- Johnsonberg — 1 person\n- Lake Melissa — 1 person\n- Powellville — 1 person",
+        "cypher_query": "",
+        "execution_time": 10.933228969573975,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, there is information for two educational institutions associated with different cities:\n\n1. **Mirandatown Institute of Technology**\n2. **University of Port Rebecca**\n\nEach institution seems to be linked to a different candidate, but the context does not explicitly state the current city/location of the candidates, only where they studied.\n\n**Conclusion:**  \nWith the given context, I cannot determine which city has the most candidates, as the current locations of the candidates are not provided—only the names of educational institutions. If you meant to count by universities listed in CVs, then **Mirandatown** and **Port Rebecca** each appear once, resulting in a tie. If you need a count based on another criterion or more cities, please clarify or provide additional context.",
+        "chunks_retrieved": 5,
+        "execution_time": 2.2256791591644287,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 17,
+      "question": "What percentage of people have cloud certifications?",
+      "category": "aggregation",
+      "ground_truth": "73%",
+      "graphrag": {
+        "answer": "20 out of 31 people have cloud-related certifications — that is 64.52% (rounded to two decimal places).",
+        "cypher_query": "",
+        "execution_time": 11.262514591217041,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": true,
+          "numerical_accuracy": false,
+          "completeness_score": 0.0,
+          "quality_score": 0.273972602739726
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, there are three separate CV extracts that mention certifications:\n\n1. **First CV extract:**  \nGoogle Cloud Professional (Cloud Engineer) — Issued 2023\n\n2. **Second CV extract:**  \nNone at this time — actively pursuing professional training\n\n3. **Third CV extract:**  \n- Google Cloud Professional — Data Engineer (Issued 2023)  \n- AWS Certified Solutions Architect — Associate (Issued 2020)  \n- Certified Kubernetes Administrator (CKA) (Issued 2022)\n\nThere is also mention of:\n\n4. **Another extract (possibly 4th person):**  \nCertified Kubernetes Administrator (CKA) — Linux Foundation/CNCF, 2022   \nGoogle Cloud Professional (Cloud Engineer) — Google Cloud, 2021\n\nAnalyzing these:\n\n- **Person 1:** Has a cloud certification (Google Cloud Professional).\n- **Person 2:** Does not have a cloud certification at this time.\n- **Person 3:** Has multiple cloud certifications (GCP and AWS).\n- **Person 4:** Has a cloud certification (Google Cloud Professional).\n\n**Total number of people (based on certification statements):** 4  \n**Number with cloud certifications:** 3 (Persons 1, 3, and 4)\n\n**Calculation:**  \n(3 certified / 4 total) × 100% = **75% of people have cloud certifications**, based on the provided context.\n\n**Note:** This assumes that each CV/certification block refers to a different individual. If there is overlap or duplication, the percentage could be different, but based on the visible context, the best estimate is **75%**.",
+        "chunks_retrieved": 5,
+        "execution_time": 3.677166700363159,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": true,
+          "numerical_accuracy": false,
+          "completeness_score": 0.0,
+          "quality_score": 0.013698630136986356
+        }
+      }
+    },
+    {
+      "question_index": 18,
+      "question": "What is the most frequently mentioned company?",
+      "category": "aggregation",
+      "ground_truth": "Blue Harbor",
+      "graphrag": {
+        "answer": "The most frequently mentioned companies (tie) are:\n\n- Meridian Labs — 3 mentions\n- Blueharbor Technologies — 3 mentions\n- Northbridge Analytics — 3 mentions\n\nThese are the top companies by document mentions. There are 97 companies in total considered.",
+        "cypher_query": "",
+        "execution_time": 9.391976118087769,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, the most frequently mentioned company is **HarborTech Solutions**. It appears at least twice in the context:\n\n- In \"Content Management System (HarborTech Solutions)\"\n- In \"Real-time Chat System (Blue Harbor Technologies)\" (assuming \"Blue Harbor Technologies\" may be related, but if we stick strictly to the names, \"HarborTech Solutions\" appears multiple times).\n\nOther companies mentioned are \"Zephyr Data Labs\" and \"Arbor Digital,\" but they each appear only once.\n\nIf \"Blue Harbor Technologies\" and \"HarborTech Solutions\" are considered the same (due to the \"Harbor\" in their names), then \"Harbor\" companies are most frequently mentioned. Otherwise, \"HarborTech Solutions\" is the most frequent with at least two mentions.\n\n**Note:** If you want only exact name matching, \"HarborTech Solutions\" is the most frequently mentioned company based on the visible context.",
+        "chunks_retrieved": 5,
+        "execution_time": 2.6722257137298584,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 19,
+      "question": "Who are the top 3 most experienced developers?",
+      "category": "sorting",
+      "ground_truth": "William Beck, Blake Kane, Mark Burns",
+      "graphrag": {
+        "answer": "The top 3 most experienced developers in the database are:\n- Richard Savage\n- Janet Malone\n- Robert Dean\n\nThe database does not have their years_of_experience populated for these records, so I can’t provide numeric years for them.",
+        "cypher_query": "",
+        "execution_time": 10.373445272445679,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, only one developer’s name and experience is clearly visible:\n\n1. **Jonathan Watson**  \n   - ~12 years building backend systems, developer-facing APIs, and modern front-end experiences  \n   - Senior Software Engineer at North Ridge Systems (current role)  \n   - Significant experience across multiple companies and technologies.\n\nThe context does not provide other developer names or their experience durations. Therefore, **Jonathan Watson is the only developer with clear experience listed** in the context. The top 3 cannot be fully determined from the provided information.\n\n**Limitation:** Only one developer (Jonathan Watson) is named and has years of experience specified in the context. Additional names and experience details are not visible.",
+        "chunks_retrieved": 5,
+        "execution_time": 2.355036973953247,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 20,
+      "question": "List the 5 people with the most programming languages",
+      "category": "sorting",
+      "ground_truth": "Jonathan Watson, Lindsey Norris, Blake Kane, Carly Todd, Casey Hebert",
+      "graphrag": {
+        "answer": "Top 5 people with the most programming languages:\n\n1. Carly Todd — 5 languages: TypeScript, C++, Rust, Python, JavaScript  \n2. Blake Kane — 5 languages: Python, Rust, C++, TypeScript, JavaScript  \n3. Megan Johnson — 4 languages: Go, Python, Java, JavaScript  \n4. Joanne Murphy — 4 languages: Java, Go, Rust, TypeScript  \n5. Richard Savage — 4 languages: JavaScript, Python, TypeScript, Go",
+        "cypher_query": "",
+        "execution_time": 16.51471757888794,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.2,
+          "quality_score": 0.2
+        }
+      },
+      "naive_rag": {
+        "answer": "Based solely on the provided context, here are the five people with the most programming languages listed in their CVs:\n\n**1. CV 1:**\n- Programming Languages: C++, Python, TypeScript, JavaScript, Rust\n- Total: 5\n\n**2. CV 2:**\n- Languages: TypeScript, Java, Go, Rust\n- Total: 4\n\n**3. CV 3:**\n- Programming & Languages: JavaScript, Node.js, Go, Java\n- Total: 4 (“Node.js” typically considered a framework/runtime, but listed under languages on this CV)\n- Also lists TypeScript, Python under additional skills (section slightly ambiguous but visible count is 6 if including these)\n- Total (adjusted): JavaScript, Node.js, Go, Java, TypeScript, Python = 6\n\n**4. CV 4:**\n- Programming: Python, Java, Rust, TypeScript, Node.js\n- Total: 5\n\n**Summary List in order (most to least) based on context:**\n1. CV 3 — 6 languages: JavaScript, Node.js, Go, Java, TypeScript, Python\n2. CV 1 — 5 languages: C++, Python, TypeScript, JavaScript, Rust\n3. CV 4 — 5 languages: Python, Java, Rust, TypeScript, Node.js\n4. CV 2 — 4 languages: TypeScript, Java, Go, Rust\n\n**Note:** Only 4 CVs provided, so the maximum list is 4 people.\n\nIf there are more CVs in the full context, they are not shown here. If you need the top 5 and have another CV, please provide the details, as only 4 can be determined from the visible context.",
+        "chunks_retrieved": 5,
+        "execution_time": 3.7960758209228516,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 21,
+      "question": "Rank all candidates by their number of certifications",
+      "category": "sorting",
+      "ground_truth": "Mark Burns, Casey Hebert, William Beck, Blake Kane, Pamela Stevenson, Belinda Campbell, Shannon White, Kimberly Young, Joanne Murphy, Susan Lee, Steven Perez, Daniel Barron, Rebecca Smith, Lindsey Norris, Becky Watson, Antonio Kelly, Mary Ellis, John Williams, Carly Todd, Janet Malone, Susan Day, Kristen Adams, Michelle Pollard, Allison Petty, Megan Johnson, Amy Patton, Barbara Garcia, Robert Dean, Jonathan Watson, Shannon White, Janet Malone\n\n(Note: Tie-breakers not specified; names with equal counts are listed according to overall database order.)",
+      "graphrag": {
+        "answer": "There are 31 people considered. Below are the candidates ranked by number of certifications (cert_count), highest to lowest. I list everyone the database returned with non-zero certifications; the remaining people (not listed) have 0 certifications.\n\n- Antonio Kelly — 3 certifications\n- Casey Hebert — 3 certifications\n- Joanne Murphy — 3 certifications\n- Jonathan Watson — 3 certifications\n- Mark Burns — 3 certifications\n- Shannon White — 3 certifications\n- Steven Perez — 3 certifications\n- Susan Lee — 3 certifications\n- Barbara Garcia — 2 certifications\n- Becky Watson — 2 certifications\n\nThere are 21 other people in the database with 0 certifications (not listed above).",
+        "cypher_query": "",
+        "execution_time": 21.775836944580078,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.20833333333333334,
+          "quality_score": 0.20833333333333334
+        }
+      },
+      "naive_rag": {
+        "answer": "Based only on the provided context from CVs, here’s a ranking of the candidates by their number of certifications:\n\n**Candidate 1:**\n- Certified Kubernetes Administrator (CKA) — Linux Foundation / CNCF, 2021\n- Microsoft Certified: Azure Developer Associate — Microsoft, 2019\n**Total certifications: 2**\n\n**Candidate 2:**\n- Google Cloud Professional (Cloud Engineer) — Issued 2023\n**Total certifications: 1**\n\n**Candidate 3:**\n- None completed to date — currently preparing for AWS Certified Solutions Architect (expected Q3 2026)\n**Total certifications: 0 (in progress, not yet completed)**\n\n**Candidate 4:**\n- None at this time — actively pursuing training\n**Total certifications: 0**\n\n**Candidate 5:**\n- Scrum Master Certification (Certified ScrumMaster — CSM)\n**Total certifications: 1**\n\n**Ranking (most to least certifications):**\n1. Candidate 1 (2 certifications)\n2. Candidate 2 (1 certification)\n2. Candidate 5 (1 certification)\n4. Candidate 3 (0 certifications; preparing)\n4. Candidate 4 (0 certifications; actively pursuing)\n\n**Note:** If candidate names are required, please provide them or the corresponding identifiers. This ranking is based on the visible context only.",
+        "chunks_retrieved": 5,
+        "execution_time": 2.9558870792388916,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.05555555555555555,
+          "quality_score": 0.05555555555555555
+        }
+      }
+    },
+    {
+      "question_index": 22,
+      "question": "Who has the most diverse skill set?",
+      "category": "sorting",
+      "ground_truth": "Lindsey Norris",
+      "graphrag": {
+        "answer": "Becky Watson has the most diverse skill set: 21 distinct skills/technologies.\n\nHer skills:\n- Restful Api Design\n- Vue.Js\n- Mentoring And Technical Leadership\n- Angular\n- Typescript\n- Ci/Cd\n- Microsoft Azure\n- Machine Learning\n- Python\n- Test-Driven Development\n- Aws\n- Microservices\n- Fastapi\n- Performance Tuning\n- Computer Science\n- Kubernetes\n- Java\n- Docker\n- Redis\n- Postgresql\n- Flask",
+        "cypher_query": "",
+        "execution_time": 10.79914379119873,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the context provided, **Candidate 3** appears to have the most diverse skill set. Here’s why:\n\n### Candidate 3’s Skill Set:\n- **Programming & Frameworks:** Java (Advanced), Python (Intermediate), TypeScript (Intermediate), Angular (Advanced), Vue.js (Intermediate), Flask (Intermediate), FastAPI (Beginner)\n- **Data & Storage:** PostgreSQL (Expert), Redis (Intermediate)\n- **Architecture & DevOps:** Microservices (Intermediate), Kubernetes (practical experience; Certified Kubernetes Administrator), Docker, CI/CD\n- **Cloud & Platforms:** AWS (Beginner), Microsoft Azure (familiar; Microsoft Azure Developer certified)\n- **Machine Learning:** Machine Learning (Expert) — model building, feature engineering, productionization, monitoring\n- **Other:** RESTful API design, performance tuning, test-driven development, mentoring and technical leadership\n\n### Comparison with Others:\n- Candidates 1, 2, and 4 have strong skills, but they are missing areas such as machine learning (at an expert level), cloud platform familiarity/certifications in both AWS and Azure, and front-end frameworks proficiency in both Angular and Vue.js.\n- Candidate 3 offers a blend of:\n  - Multiple programming languages and frameworks (backend and frontend)\n  - Broad database expertise\n  - Hands-on and certified Kubernetes/DevOps experience\n  - Multi-cloud familiarity and certifications\n  - Advanced machine learning skills\n  - Leadership and best-practices experience\n\n**Conclusion:**  \n**Candidate 3 has the most diverse skill set among those listed in the context.**",
+        "chunks_retrieved": 5,
+        "execution_time": 2.9813320636749268,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 23,
+      "question": "List people in order of their career progression",
+      "category": "sorting",
+      "ground_truth": "Casey Hebert, William Beck, John Williams, Mark Burns, Blake Kane, Kimberly Young, Megan Johnson, Carly Todd, Steven Perez, Michelle Pollard, Shannon White, Belinda Campbell, Joanne Murphy, Lindsey Norris, Susan Lee, Janet Malone DVM, Kristen Adams, Mary Ellis, Pamela Stevenson, Becky Watson, Susan Day, Robert Dean, Jonathan Watson, Daniel Barron, Allison Petty, Antonio Kelly, Amy Patton, Barbara Garcia, Richard Savage, Rebecca Smith.",
+      "graphrag": {
+        "answer": "Do you mean “career progression” as in:\n\n1) A chronological job-history for each person (their job titles, companies and dates), or  \n2) A ranking of people by how far they progressed (e.g., highest current seniority/title), or  \n3) A ranking by number of distinct roles/promotions they’ve had, or  \n4) Something else — please specify.\n\nTell me which option you want (or describe another definition) and I’ll produce the ordered list.",
+        "cypher_query": "",
+        "execution_time": 5.343997240066528,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      },
+      "naive_rag": {
+        "answer": "Based only on the visible context, the following information about career progression can be inferred:\n\n**Person 1** (Mirandatown Institute of Technology, graduated 2012)\n- Education: Bachelor of Science in Computer Science (2008–2012), Mirandatown Institute of Technology\n- Certifications: Certified Kubernetes Administrator (CKA), Microsoft Certified: Azure Developer Associate\n- Career highlights:\n  - Mentored 4 junior engineers (2 promoted within 12 months)\n  - Describes skills at advanced production level (e.g., daily use of Python, etc.)\n\n**Person 2** (Port Calebfurt University, graduated 2015)\n- Education: BSc (Hons) Computer Science (2011–2015), Port Calebfurt University\n- Certifications: AWS Certified Solutions Architect, Certified Kubernetes Administrator, Scrum Master Certification\n- Career highlights:\n  - Mentored and promoted 4 engineers to senior-level roles over 3 years\n  - Increased deploy velocity, reduced payment processing time, improved API latency\n\n**Order by career timeline (earliest degree to latest):**\n1. Person 1: Graduated in 2012\n2. Person 2: Graduated in 2015\n\n**Order by career progression (estimated seniority, promotions/mentorship):**\n- Both individuals mention mentoring engineers and promoting some to senior positions, suggesting similar levels of career progression in terms of leadership/mentorship.\n- Person 1 has mentored 4 junior engineers (2 promoted within 12 months, but it is not clear over how many years).\n- Person 2 mentored and promoted 4 engineers to senior roles over 3 years.\n\n**Summary list (by education/timeline):**\n1. Mirandatown Institute of Technology graduate (2012)\n2. Port Calebfurt University graduate (2015)\n\nIf you need more specific names or roles, the context does not provide them. This ordering is by education/career start date as provided.",
+        "chunks_retrieved": 5,
+        "execution_time": 4.16627049446106,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 24,
+      "question": "Which candidates have the most company experience?",
+      "category": "sorting",
+      "ground_truth": "William Beck, Blake Kane",
+      "graphrag": {
+        "answer": "Top company experience: 4 companies — Carly Todd and John Williams.\n\nOther candidates with company experience (by company_count):\n\n- 3 companies: Allison Petty; Amy Patton; Antonio Kelly; Barbara Garcia; Becky Watson; Belinda Campbell; Blake Kane; Casey Hebert; Daniel Barron; Janet Malone; Joanne Murphy; Jonathan Watson; Kimberly Young; Kristen Adams; Lindsey Norris; Mark Burns; Mary Ellis; Megan Johnson; Michelle Pollard; Pamela Stevenson; Rebecca Smith; Richard Savage; Robert Dean; Shannon White; Steven Perez; Susan Day; Susan Lee; William Beck\n\nIn summary: Carly Todd and John Williams have the most company experience (4 companies each). The remaining listed candidates each have worked at 3 companies.",
+        "cypher_query": "",
+        "execution_time": 11.503921031951904,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": true,
+          "numerical_accuracy": null,
+          "completeness_score": 0.5,
+          "quality_score": 0.5
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided CV context, there is **no explicit information about company experience or previous employers** for any candidate. The CV excerpts focus on skills, certifications, education, open-source/community involvement, and technical interests, but do not mention company names, specific roles, durations, or employers.\n\n**Therefore, I cannot determine which candidates have the most company experience from the provided information.**",
+        "chunks_retrieved": 5,
+        "execution_time": 2.1498169898986816,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 25,
+      "question": "Find all pairs of people who attended the same university",
+      "category": "multi_hop_reasoning",
+      "ground_truth": "Shannon White, Janet Malone â€” University of Port Paula  \nJohn Williams, Kimberly Young â€” University of West Lance  \nSusan Lee, Janet Malone â€” University of Eastbridge  \nSusan Day, Megan Johnson â€” State University of Northland  \nBarbara Garcia, Steven Perez â€” State University of Johnsonberg  \nAmy Patton, Kimberly Young â€” North Benjamin Institute of Technology  \nPamela Stevenson, Mark Burns â€” University of Morganland  \nRebecca Smith, Daniel Barron â€” Westbridge University  \nBlake Kane, Casey Hebert â€” Mirandatown Institute of Technology  \nBecky Watson, Steven Perez â€” Riverview State University  \nBelinda Campbell, Lindsey Norris â€” University of East Melinda  \nCarly Todd, Lindsey Norris â€” Lakeview University  \nBlake Kane, Carly Todd â€” University of Westhaven",
+      "graphrag": {
+        "answer": "I couldn't find any pairs — the graph doesn't currently return matching STUDIED_AT relationships that form person-to-person pairs at the same university.\n\nIf you'd like, I can:\n- Run a broader check (show for each university the list of students) to confirm whether any university has more than one person, or\n- Return all persons with their university (one-by-one), so you can spot overlaps.\n\nWhich would you prefer?",
+        "cypher_query": "",
+        "execution_time": 10.828681707382202,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.031746031746031744,
+          "quality_score": 0.031746031746031744
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, here are the universities attended by each person:\n\n1. State University of Johnfort — Graduated May 2015\n2. University of Port Rebecca — 2011–2015\n3. State University of Northland · 2010–2014\n4. Westbridge University — 2010–2014\n\nLooking for pairs who attended the same university:\n\n**Analysis:**\n- No two people listed attended the same university. Each university mentioned appears only once among the CVs.\n\n**Conclusion:**\nThere are no pairs of people who attended the same university based on the provided context.",
+        "chunks_retrieved": 5,
+        "execution_time": 2.150453805923462,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.1111111111111111,
+          "quality_score": 0.1111111111111111
+        }
+      }
+    },
+    {
+      "question_index": 26,
+      "question": "Which people have worked at the same companies?",
+      "category": "multi_hop_reasoning",
+      "ground_truth": "Shannon White, Antonio Kelly, Barbara Garcia, Susan Lee, Susan Day, John Williams, Joanne Murphy, William Beck, Kimberly Young, Allison Petty, Kristen Adams, Steven Perez, Amy Patton, Mark Burns, Becky Watson, Michelle Pollard, Blake Kane, Lindsey Norris, Carly Todd, Casey Hebert, Janet Malone, Pamela Stevenson, Belinda Campbell, Megan Johnson, Mary Ellis, Daniel Barron, Rebecca Smith, Jonathan Watson, Janet Malone, Joanne Murphy, Susan Lee\n\n(Note: Many have worked at \"Blue Harbor Labs/Technologies/Systems/etc.\", \"Meridian Systems/Labs/Data Labs/Payments\", \"Northbridge Analytics/Systems/Labs\" and others; some also share companies such as Aurora, Nova, EchoWave, etc.)",
+      "graphrag": {
+        "answer": "There are 10 unordered pairs of people who have worked at the same company:\n\n- Allison Petty — Kimberly Young: Northbridge Systems  \n- Amy Patton — Mark Burns: Blueharbor Technologies  \n- Amy Patton — Michelle Pollard: Blueharbor Technologies  \n- Antonio Kelly — Daniel Barron: Various Clients  \n- Barbara Garcia — Shannon White: Blue Harbor Labs  \n- Blake Kane — Casey Hebert: Meridian Labs  \n- Blake Kane — Jonathan Watson: Meridian Labs  \n- Casey Hebert — Jonathan Watson: Meridian Labs  \n- Joanne Murphy — William Beck: Meridian Payments  \n- Kristen Adams — Pamela Stevenson: Blue Harbor Systems",
+        "cypher_query": "",
+        "execution_time": 14.585027933120728,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.25,
+          "quality_score": 0.25
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, there is information for only one clearly named person:\n\n- Becky Watson\n\nBecky Watson has worked at the following companies:\n- North Meridian Labs\n- Meridian Systems\n- Blue Harbor Labs\n\nThere is no other named individual or CV context provided that lists employment history for another person, so I cannot determine if any other people have worked at the same companies.\n\n**Summary:**  \nBased on the visible context, there is not enough information to determine if multiple people have worked at the same companies. Only Becky Watson’s employment history is available.",
+        "chunks_retrieved": 5,
+        "execution_time": 2.231006145477295,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0625,
+          "quality_score": 0.0625
+        }
+      }
+    },
+    {
+      "question_index": 27,
+      "question": "Find developers who have complementary skills for a full-stack team",
+      "category": "multi_hop_reasoning",
+      "ground_truth": "Shannon White, Richard Savage, Megan Johnson, Blake Kane, Lindsey Norris, Pamela Stevenson, Becky Watson, Susan Lee, Janet Malone DVM, Carly Todd, Mark Burns, Kimberly Young, Steven Perez, Michelle Pollard, Joanne Murphy, Belinda Campbell, Kristen Adams, William Beck, Jonathan Watson, Susan Day, Antonio Kelly, Amy Patton, Allison Petty, Daniel Barron, Mary Ellis, Rebecca Smith, John Williams, Janet Malone DVM, Casey Hebert",
+      "graphrag": {
+        "answer": "Here are candidates identified for each role (matching skills and available years of experience). Results are limited to up to 5 people per role and ordered by number of matching skills then years_experience.\n\nFrontend (skills matched: React, Angular, Vue, JavaScript, TypeScript)\n1. Blake Kane — 12 years — Matching skills: Angular, TypeScript, JavaScript  \n2. Kristen Adams — 9 years — Matching skills: TypeScript, React, Angular  \n3. Amy Patton — 7 years — Matching skills: React, Angular, JavaScript  \n4. Richard Savage — years of experience not specified — Matching skills: JavaScript, Angular, TypeScript  \n5. Carly Todd — years of experience not specified — Matching skills: TypeScript, JavaScript\n\nBackend (skills matched: Node.js, Java, Python, Go, C#, Ruby)\n1. Megan Johnson — 10 years — Matching skills: Node.js, Go, Python, Java  \n2. Joanne Murphy — 9 years — Matching skills: Java, Go, Node.js  \n3. Belinda Campbell — 9 years — Matching skills: Python, Node.js, Java  \n4. Amy Patton — 7 years — Matching skills: Node.js, Java, Go  \n5. Richard Savage — years of experience not specified — Matching skills: Python, Go\n\nDevOps / Cloud (skills matched: AWS, Azure, GCP, Kubernetes, Docker, CI/CD)\n- 0 candidates found matching those DevOps/cloud skill terms in the database.\n\nDatabase (skills matched: PostgreSQL, MySQL, MongoDB, Redis)\n- 0 candidates found matching those database skill terms in the database.\n\nFull-stack (requirement: at least one frontend AND one backend skill)\n- 0 candidates found who satisfy both frontend and backend criteria based on the matched skill lists.\n\nIf you want, I can (pick one): return more candidates per role, relax/add skill terms for DevOps or Database, or produce short candidate profiles (full skill lists and contact-available metadata) for a selected set. Which would you prefer?",
+        "cypher_query": "",
+        "execution_time": 45.2789843082428,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.14545454545454545,
+          "quality_score": 0.14545454545454545
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context from CVs, here’s an analysis of developers and their complementary skills for forming a full-stack team:\n\n**Developer 1 (CV snippets):**\n- Languages: Java (Advanced), JavaScript (Expert in ES6+), Go (Intermediate), Node.js (Intermediate), Python (Intermediate)\n- Databases: MySQL (Expert), MongoDB (Advanced), PostgreSQL (Intermediate)\n- Frontend: Angular (Beginner), Modern SPA patterns, server-side rendering experience\n- Tools & DevOps: Docker (Expert), REST APIs, CI/CD pipelines (Jenkins/GitHub Actions), Monitoring (Prometheus/Grafana)\n- Practices: TDD, code reviews, mentoring, performance tuning\n\n**Developer 2 (Kimberly Young):**\n- Languages: Java (Advanced), Python (Intermediate), TypeScript (Intermediate)\n- Frontend: Angular (Advanced), Vue.js (Intermediate)\n- Frameworks/Backend: Flask (Intermediate), FastAPI (Beginner)\n- Databases: PostgreSQL (Expert), Redis (Intermediate)\n- Architecture & DevOps: Microservices (Intermediate), Kubernetes (Certified Administrator), Docker, CI/CD\n- Cloud: AWS (Beginner), Azure (Certified)\n\n**Developer 3 (unnamed, possibly the same as 1 or 2, but listed separately):**\n- Languages: Rust (Expert), FastAPI (Intermediate)\n- Cloud: AWS (Advanced)\n- Databases: MongoDB (Advanced)\n- DevOps: Docker Certified Associate, Certified Kubernetes Administrator\n\n**Complementary Skills Overview:**\n\n- **Frontend:** Kimberly Young provides strong Angular (Advanced) and Vue.js (Intermediate) skills. Developer 1 brings JavaScript expertise and some Angular experience. This combines deep framework expertise with broad JS architectural capability.\n- **Backend:** Developer 1 offers strong Java and Node.js. Kimberly Young reinforces Java and brings Python experience. Developer 3 adds Rust and FastAPI expertise.\n- **Databases:** MySQL (Expert, Dev 1), PostgreSQL (Expert, Kimberly), MongoDB (Advanced, Dev 1 & 3), Redis (Intermediate, Kimberly).\n- **DevOps/Cloud:** All have Docker/Kubernetes experience (two are certified in Kubernetes/Docker). AWS knowledge ranges from beginner to advanced. CI/CD experience is present.\n- **Other:** REST API expertise, test-driven development, mentoring, code reviews, performance tuning, system observability.\n\n**Conclusion:**\n- **Front-end:** Kimberly Young (Angular, Vue.js), Developer 1 (JavaScript, modern SPA).\n- **Back-end:** Developer 1 (Java, Node.js, Go, Python), Kimberly Young (Java, Python), Developer 3 (Rust, FastAPI).\n- **Databases:** Developer 1 (MySQL, MongoDB, PostgreSQL), Kimberly Young (PostgreSQL, Redis), Developer 3 (MongoDB).\n- **DevOps:** All cover Docker, Kubernetes; Developer 1 and Developer 3 are certified. All have CI/CD experience.\n- **Cloud:** AWS (Dev 3 is advanced), Azure (Kimberly Young is certified).\n\n**These developers collectively cover all key areas of full-stack development (front-end, back-end, database, DevOps, cloud) and are likely to form a highly complementary full-stack team.**",
+        "chunks_retrieved": 5,
+        "execution_time": 5.768377304077148,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.01818181818181818,
+          "quality_score": 0.01818181818181818
+        }
+      }
+    },
+    {
+      "question_index": 28,
+      "question": "Identify people who could mentor others based on shared skills",
+      "category": "multi_hop_reasoning",
+      "ground_truth": "Shannon White, Antonio Kelly, Susan Lee, Janet Malone, Susan Day, John Williams, Joanne Murphy, William Beck, Barbara Garcia, Kimberly Young, Allison Petty, Megan Johnson, Kristen Adams, Steven Perez, Mary Ellis, Amy Patton, Daniel Barron, Pamela Stevenson, Robert Dean, Rebecca Smith, Mark Burns, Belinda Campbell, Blake Kane, Becky Watson, Michelle Pollard, Lindsey Norris, Carly Todd, Casey Hebert",
+      "graphrag": {
+        "answer": "I identified people who could act as mentors (they either have a mentoring skill or hold leadership job titles). For each mentor I show: years_experience, why they qualify (mentoring skill or leadership title), their key skills/technologies, and up to 10 potential mentees with the shared skills that connect them.\n\n1) John Williams — 11 years — qualifies by leadership title  \n   - Skills: Jenkins; Data Science; Kubernetes; Vue.Js; Angular; Microservices; Go; React; C++; Full Stack Developer; Senior Backend Engineer; Lead Backend Engineer; Principal Software Engineer  \n   - Top mentees (name — years — shared skills):  \n     - Jonathan Watson — 12 — vue.js, angular, microservices, go, react  \n     - Blake Kane — 12 — kubernetes, angular, c++  \n     - Mark Burns — 11 — jenkins, data science, microservices  \n     - Steven Perez — 7 — jenkins, data science, vue.js, go, react  \n     - Susan Day — 8 — jenkins, vue.js, react  \n     - Becky Watson — 8 — kubernetes, vue.js, angular, microservices  \n     - Amy Patton — 7 — data science, angular, go, react  \n     - Daniel Barron — 6 — data science, kubernetes, angular, react  \n     - Janet Malone — (unknown) — data science, kubernetes, vue.js, c++  \n     - Richard Savage — (unknown) — jenkins, data science, angular, microservices, go\n\n2) Mark Burns — 11 years — qualifies by mentoring skill  \n   - Skills: Machine Learning; Django; Python; MongoDB; Java; Redis; Microservices; Rust; Git; Jenkins; Data Science; AWS; Software Engineer; Senior Software Engineer; Lead Backend Engineer  \n   - Top mentees:  \n     - Steven Perez — 7 — machine learning, django, python, mongodb, redis, jenkins, data science  \n     - Belinda Campbell — 9 — django, python, java, redis, rust, data science, aws  \n     - Blake Kane — 12 — django, python, mongodb, rust, git  \n     - Joanne Murphy — 9 — django, java, redis, rust, aws  \n     - Mary Ellis — 9 — django, mongodb, java, rust, aws  \n     - Pamela Stevenson — 10 — machine learning, django, python, microservices, git, aws  \n     - Becky Watson — 8 — machine learning, python, java, redis, microservices, aws  \n     - Antonio Kelly — 6 — machine learning, django, python, redis, rust, git  \n     - Amy Patton — 7 — machine learning, java, git, data science, aws  \n     - Daniel Barron — 6 — machine learning, redis, git, data science, aws\n\n3) Rebecca Smith — 10 years — qualifies by leadership title  \n   - Skills: MySQL; JavaScript; Machine Learning; FastAPI; Git; Django; (Senior Machine Learning Engineer; Backend Developer / Engineering Lead; Full Stack Developer)  \n   - Top mentees:  \n     - Blake Kane — 12 — javascript, fastapi, git, django  \n     - Pamela Stevenson — 10 — machine learning, fastapi, git, django  \n     - Mark Burns — 11 — machine learning, git, django  \n     - Amy Patton — 7 — javascript, machine learning, git  \n     - Antonio Kelly — 6 — mysql, machine learning, git, django  \n     - Allison Petty — 6 — mysql, javascript, git  \n     - Daniel Barron — 6 — machine learning, fastapi, git  \n     - Susan Day — 8 — mysql, machine learning, git  \n     - Susan Lee — 8 — machine learning, git, django  \n     - Richard Savage — (unknown) — javascript, fastapi, django\n\n4) Belinda Campbell — 9 years — qualifies by leadership title  \n   - Skills: Django; Python; Kubernetes; TypeScript; Node.js; Data Science; Java; Vue.Js; Redis; AWS; Docker; Rust; (Software Engineer; Senior Backend Engineer; Lead Software Engineer)  \n   - Top mentees:  \n     - Joanne Murphy — 9 — django, kubernetes, typescript, node.js, java, redis, aws, docker, rust  \n     - Mary Ellis — 9 — django, kubernetes, typescript, java, aws, docker, rust  \n     - Antonio Kelly — 6 — django, python, kubernetes, node.js, redis, docker, rust  \n     - Mark Burns — 11 — django, python, data science, java, redis, aws, rust  \n     - Becky Watson — 8 — python, kubernetes, typescript, java, vue.js, redis, aws, docker  \n     - Blake Kane — 12 — django, python, kubernetes, typescript, rust  \n     - Steven Perez — 7 — django, python, data science, vue.js, redis, docker  \n     - Daniel Barron — 6 — kubernetes, data science, redis, aws, docker  \n     - Amy Patton — 7 — node.js, data science, java, aws, docker  \n     - Carly Todd — (unknown) — python, kubernetes, typescript, docker, rust\n\n5) Becky Watson — 8 years — qualifies by mentoring skill  \n   - Skills: RESTful API Design; Vue.Js; Mentoring And Technical Leadership; Angular; TypeScript; CI/CD; Microsoft Azure; Machine Learning; Python; TDD; AWS; Microservices; FastAPI; Performance Tuning; Computer Science; Kubernetes; Java; Docker; Redis; PostgreSQL; Flask  \n   - Top mentees:  \n     - Belinda Campbell — 9 — vue.js, typescript, python, aws, kubernetes, java, docker, redis  \n     - Joanne Murphy — 9 — typescript, test-driven development, aws, fastapi, kubernetes, java, docker, redis  \n     - Mary Ellis — 9 — typescript, aws, fastapi, kubernetes, java, docker, flask  \n     - Daniel Barron — 6 — angular, machine learning, aws, fastapi, kubernetes, docker, redis, postgresql  \n     - Pamela Stevenson — 10 — typescript, machine learning, python, aws, microservices, fastapi, postgresql  \n     - Antonio Kelly — 6 — machine learning, python, performance tuning, kubernetes, docker, redis, postgresql  \n     - Janet Malone — (unknown) — vue.js, machine learning, fastapi, kubernetes, java, redis, postgresql  \n     - Mark Burns — 11 — machine learning, python, aws, microservices, java, redis  \n     - Blake Kane — 12 — angular, typescript, python, fastapi, computer science, kubernetes  \n     - Jonathan Watson — 12 — vue.js, angular, microservices, computer science, java, docker, redis\n\n6) Lindsey Norris — 8 years — qualifies by mentoring skill  \n   - Skills: ETL Pipelines; API Design; Distributed Systems; DevOps; Testing; Data Science; Machine Learning; CI/CD; Feature Engineering; Mentoring; Model Evaluation; Algorithms; System Design; Observability; Backend Engineer; Platform; Data Engineer / Software Developer; Senior Software Engineer  \n   - Top mentees:  \n     - Kimberly Young — 8 — devops, data science, ci/cd, observability  \n     - Becky Watson — 8 — machine learning, ci/cd  \n     - Mark Burns — 11 — data science, machine learning  \n     - Steven Perez — 7 — data science, machine learning  \n     - Amy Patton — 7 — data science, machine learning  \n     - Daniel Barron — 6 — data science, machine learning  \n     - Antonio Kelly — 6 — machine learning, system design, observability  \n     - Allison Petty — 6 — api design, ci/cd  \n     - Janet Malone — (unknown) — data science, machine learning  \n     - Robert Dean — (unknown) — api design, devops, machine learning, observability\n\n7) Amy Patton — 7 years — qualifies by leadership title  \n   - Skills: PostgreSQL; Machine Learning; React; Node.js; Angular; Java; Go; AWS; Data Science; Docker; Git; JavaScript; (Lead Backend Engineer; Senior Data Engineer; Full Stack Developer)  \n   - Top mentees:  \n     - Daniel Barron — 6 — postgresql, machine learning, react, angular, aws, data science, docker, git  \n     - Allison Petty — 6 — postgresql, node.js, java, docker, git, javascript  \n     - Megan Johnson — 10 — node.js, angular, java, go, docker, javascript  \n     - Antonio Kelly — 6 — postgresql, machine learning, react, node.js, docker, git  \n     - Steven Perez — 7 — postgresql, machine learning, react, go, data science, docker  \n     - Becky Watson — 8 — postgresql, machine learning, angular, java, aws, docker  \n     - Belinda Campbell — 9 — node.js, java, aws, data science, docker  \n     - Joanne Murphy — 9 — node.js, java, go, aws, docker  \n     - Pamela Stevenson — 10 — postgresql, machine learning, go, aws, git  \n     - Mark Burns — 11 — machine learning, java, aws, data science, git\n\n8) Allison Petty — 6 years — qualifies by mentoring skill  \n   - Skills: MongoDB; Java; CI/CD; PostgreSQL; Computer Science; JavaScript; Prometheus/Grafana; Git; Websockets; Observability; API Design; Mentoring And Code Reviews; REST APIs; Docker; Node.js; MySQL; Performance Tuning  \n   - Top mentees:  \n     - Amy Patton — 7 — java, postgresql, javascript, git, docker, node.js  \n     - Antonio Kelly — 6 — postgresql, git, docker, node.js, mysql, performance tuning  \n     - Becky Watson — 8 — java, ci/cd, postgresql, computer science, docker, performance tuning  \n     - Megan Johnson — 10 — java, javascript, docker, node.js  \n     - Blake Kane — 12 — mongodb, computer science, javascript, git  \n     - Rebecca Smith — 10 — javascript, git, mysql  \n     - Mark Burns — 11 — mongodb, java, git  \n     - William Beck — 12 — postgresql, git, node.js  \n     - Daniel Barron — 6 — postgresql, git, docker  \n     - Steven Perez — 7 — mongodb, postgresql, docker\n\nNotes and caveats\n- Mentor qualification: I included people who explicitly have a mentoring/mentor skill label (e.g., \"Mentoring And Technical Leadership\", \"Mentoring And Code Reviews\", \"Mentoring\") or who hold leadership job titles (lead/manager/director/head/principal/architect).  \n- Shared-skill matches use Skill and Technology ids as recorded (case-insensitive matching). Years of experience are included when present; some records are unspecified.  \n- Mentees shown are limited to top matches per mentor (up to 10), ordered by number of shared skills and then by years_experience where available.  \n- If you want, I can: produce a CSV of these mentor→mentee mappings, expand mentee lists, filter mentors by minimum years_experience, or restrict matches to specific technologies (e.g., cloud, web front-end). Which would you like next?",
+        "cypher_query": "",
+        "execution_time": 54.64946174621582,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": true,
+          "numerical_accuracy": null,
+          "completeness_score": 0.4,
+          "quality_score": 0.4
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, the following people have demonstrated mentoring experience and could mentor others:\n\n1. **Person 1**  \n- Runs a monthly \"Postmortem Club\" for blameless learning culture  \n- Mentored 4 junior engineers through onboarding and 1:1s (two promoted)\n\n2. **Person 2**  \n- Mentor, Port Paula Women in Tech meetup (runs monthly sessions on software career transitions and code review clinics)\n\n3. **Person 3**  \n- Mentor for local coding bootcamp graduates\n\n4. **Person 4**  \n- Enjoys mentoring at local coding meetups  \n- Runs quarterly brown-bag sessions on database performance tuning\n\n**Shared skills/areas** where they could mentor:\n- Software engineering, onboarding, and career transitions\n- Code review practices\n- Applied machine learning (mentioned as an interest by multiple people)\n- Open-source contributions and engineering best practices\n- Database performance tuning\n\n**Note:** More specific matching of shared skills would require additional detail from the individual CVs, but \"mentoring,\" \"software engineering,\" \"open-source,\" and \"applied machine learning\" are repeated themes.",
+        "chunks_retrieved": 5,
+        "execution_time": 2.886843681335449,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 29,
+      "question": "Find all connections between people through shared employers",
+      "category": "multi_hop_reasoning",
+      "ground_truth": "Shannon White, Antonio Kelly, Barbara Garcia, Susan Lee, Janet Malone, Susan Day, John Williams, Joanne Murphy, William Beck, Kimberly Young, Allison Petty, Kristen Adams, Steven Perez, Mary Ellis, Amy Patton, Daniel Barron, Pamela Stevenson, Robert Dean, Rebecca Smith, Mark Burns, Belinda Campbell, Blake Kane, Becky Watson, Michelle Pollard, Lindsey Norris, Carly Todd, Casey Hebert\n\n(They have overlapping employers or employer mentions: Northbridge, Blue Harbor, Meridian, Aurora, Nova, SignalWave, Salient, Cedar, Harbor, etc. Note: not all 30 are linked.)",
+      "graphrag": {
+        "answer": "There are 10 connections (unordered person pairs) who share an employer. Each pair and the shared company:\n\n1. Allison Petty — Kimberly Young: Northbridge Systems  \n2. Amy Patton — Mark Burns: Blueharbor Technologies  \n3. Amy Patton — Michelle Pollard: Blueharbor Technologies  \n4. Antonio Kelly — Daniel Barron: Various Clients  \n5. Barbara Garcia — Shannon White: Blue Harbor Labs  \n6. Blake Kane — Casey Hebert: Meridian Labs  \n7. Blake Kane — Jonathan Watson: Meridian Labs  \n8. Casey Hebert — Jonathan Watson: Meridian Labs  \n9. Joanne Murphy — William Beck: Meridian Payments  \n10. Kristen Adams — Pamela Stevenson: Blue Harbor Systems",
+        "cypher_query": "",
+        "execution_time": 10.339227437973022,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.23684210526315788,
+          "quality_score": 0.23684210526315788
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided CV context, there is no explicit mention of specific employers or company names for any individuals. The context includes information on education, interests, open-source contributions, skills, and certifications, but does not name any past or current employers.\n\n**Therefore, I cannot determine any connections between people through shared employers from the information provided.**",
+        "chunks_retrieved": 5,
+        "execution_time": 1.7301180362701416,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.039473684210526314,
+          "quality_score": 0.039473684210526314
+        }
+      }
+    },
+    {
+      "question_index": 30,
+      "question": "Which people have similar career paths?",
+      "category": "multi_hop_reasoning",
+      "ground_truth": "Shannon White, Antonio Kelly, Susan Lee, Susan Day, John Williams, Joanne Murphy, William Beck, Barbara Garcia, Richard Savage, Jonathan Watson, Kimberly Young, Allison Petty, Megan Johnson, Kristen Adams, Steven Perez, Mary Ellis, Amy Patton, Daniel Barron, Pamela Stevenson, Robert Dean, Rebecca Smith, Mark Burns, Belinda Campbell, Blake Kane, Becky Watson, Michelle Pollard, Lindsey Norris, Carly Todd, Casey Hebert",
+      "graphrag": {
+        "answer": "Do you mean “similar career paths” by:\n\n1) Similar sequences of employers (they worked at the same companies),  \n2) Similar role progression (similar job titles/levels over time),  \n3) Same industry background, or  \n4) A combination of the above?\n\nPick one (or describe another definition) and I’ll find matching people accordingly.",
+        "cypher_query": "",
+        "execution_time": 6.631269693374634,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided CV context, here’s an analysis of career path similarities:\n\n**Educational Background:**\n- All candidates have bachelor’s degrees in Computer Science from different universities, around the same timeframe (2010–2014 or 2011–2015).\n- One candidate also has a master's degree in Data Science (2014–2016).\n\n**Professional Experience & Skills:**\n- All candidates show strong DevOps, CI/CD, and data science knowledge.\n- Microservices and Kubernetes feature across multiple CVs; all have experience ranging from intermediate to advanced.\n- Jenkins and Docker are commonly listed (CI/CD pipelines, containerization).\n- Data Science is present on all CVs, varying from beginner to expert.\n\n**Certifications:**\n- Multiple candidates mention Google Cloud certifications (associate/professional level).\n- Kubernetes certifications (CKA) are listed in at least one CV.\n- AWS Solution Architect (Associate) and Azure Developer certifications are present (mostly in one CV).\n- Scrum Master certification is listed by at least one candidate.\n\n**Project Work:**\n- Senior/Capstone projects in distributed systems, scheduling, recommender systems, and e-commerce platforms.\n- Focus areas: distributed systems, data platforms, performance, feature engineering.\n\n**Summary of Most Similar Career Paths:**\n- The **first, second, and fourth CVs** are the most closely aligned:\n  - All have BS in Computer Science (2010-2014 or close), with strong focus on distributed systems, databases, DevOps, and cloud platforms.\n  - All mention microservices, Kubernetes, Jenkins, and data science/machine learning.\n  - All list some form of cloud certification and advanced CI/CD & automation exposure.\n  - Interests and approach are practical, with project work and continual learning (cert preparations, open-source, technical mentoring).\n\nThe **third CV** is slightly less aligned due to the added focus on advanced data science, machine learning (with MSc), and less mention of advanced DevOps certifications, but still shares numerous overlapping technologies and foundational skills.\n\n**If you want specific individuals:**\n- The first and fourth CVs have very parallel paths: same degree, similar technical stack (Jenkins, Kubernetes, microservices, Google Cloud, DevOps), and similar project and certification patterns.\n- The second CV also fits closely, with strong overlap in databases, cloud, CI/CD, and distributed systems.\n\n**Conclusion:**  \nThree people—the authors of the first, second, and fourth CVs—have very similar career paths in Computer Science/Engineering with strong DevOps, Cloud, CI/CD, data engineering, and microservices focus. The third (MSc holder) is similar but with added emphasis on advanced data science.",
+        "chunks_retrieved": 5,
+        "execution_time": 4.700310468673706,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 31,
+      "question": "Who graduated most recently?",
+      "category": "temporal_reasoning",
+      "ground_truth": "Allison Petty",
+      "graphrag": {
+        "answer": "The most recent graduate in the database is Barbara Garcia — she graduated from State University Of Johnsonberg with a Bachelor of Science in Computer Science on 2018-01-01.",
+        "cypher_query": "",
+        "execution_time": 8.14254879951477,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, the person who graduated most recently is the one from State University of Johnfort, who graduated in May 2015.",
+        "chunks_retrieved": 5,
+        "execution_time": 0.93269944190979,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 32,
+      "question": "Find people who started their careers in the same year",
+      "category": "temporal_reasoning",
+      "ground_truth": "Shannon White, Susan Lee, Janet Malone, John Williams, Kimberly Young, Megan Johnson, Jonathan Watson, Mary Ellis, Carly Todd, Pamela Stevenson, Kristen Adams, Belinda Campbell, Blake Kane, Robert Dean\n\n(All started careers in 2011.)",
+      "graphrag": {
+        "answer": "Here are people who share the same earliest WORKED_AT start year (groups with at least two people). I’m showing the year and the person pairs found:\n\n2013\n- Pamela Stevenson — Casey Hebert  \n- William Beck — Casey Hebert  \n- William Beck — Pamela Stevenson\n\n2014\n- Janet Malone — Carly Todd  \n- Janet Malone — John Williams  \n- Janet Malone — Jonathan Watson  \n- Janet Malone — Kristen Adams  \n- Janet Malone — Lindsey Norris  \n- Janet Malone — Mark Burns  \n- Janet Malone — Mary Ellis\n\nNotes:\n- This uses explicit WORKED_AT relationship start_date values and compares the earliest start year per person.\n- Persons without explicit WORKED_AT start dates were excluded from this result. If you’d like grouped lists (all names per year) rather than pairs, or to include estimated start years based on years_experience, tell me which format you prefer.",
+        "cypher_query": "",
+        "execution_time": 61.155088663101196,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.24242424242424243,
+          "quality_score": 0.24242424242424243
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided CV context, there is information about two career start dates:\n\n1. Freelance Software Developer — Various Clients  \n   July 2016 – December 2017\n\n2. Web Application (Customer Portal) — Bluefin Mobile  \n   2015–2017\n\n3. Mobile App — Bluefin Mobile  \n   2014–2016\n\nAdditionally:\n\n- University of Port Rebecca — 2011 – 2015 (likely graduation date, not career start, unless specifically stated)\n\nFrom the above, the only explicit career start is for the \"Freelance Software Developer\" role beginning in July 2016. The \"Web Application\" role starts in 2015, and the \"Mobile App\" role starts in 2014.\n\nBased on the visible context:\n- No two people or roles clearly started in the same year.\n- If the “Freelance Software Developer” (2016) and \"Mobile App\" (2014–2016) refer to different individuals, their overlap is only in 2016, but their start years are not both 2016.\n- Only one person is clearly referenced in this context (based on continuous employment history), so it appears to be the same person across these roles.\n\nConclusion:  \nThere is **no evidence in the provided context of multiple people starting their careers in the same year**. All work history refers to a single individual, so this cannot be determined for more than one person.",
+        "chunks_retrieved": 5,
+        "execution_time": 3.4558069705963135,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.09090909090909091,
+          "quality_score": 0.09090909090909091
+        }
+      }
+    },
+    {
+      "question_index": 33,
+      "question": "Which certifications were obtained in the last 5 years?",
+      "category": "temporal_reasoning",
+      "ground_truth": "Google Cloud Professional â€” Data Engineer, Certified Kubernetes Administrator (CKA), Microsoft Certified: Azure Developer Associate, Docker Certified Associate, AWS Certified Solutions Architect â€” Associate, Scrum Master Certification (PSM I / CSM-equivalent), Certified Kubernetes Administrator â€” Linux Foundation/CNCF, Google Cloud Professional (Cloud Engineer), Google Cloud Professional â€” Cloud Architect, AWS Certified Solutions Architect â€” Amazon Web Services, Microsoft Azure Developer, Google Cloud Professional (Cloud Engineer), Docker Certified Associate, Google Cloud Professional (Associate / Professional level), Certified Kubernetes Administrator (CKA), Microsoft Certified: Azure Developer, Google Cloud Professional (Cloud Engineer), Docker Certified Associate â€” 2020, Certified Kubernetes Administrator (CKA) â€” 2021, Docker Certified Associate â€” 2020, Certified Kubernetes Administrator â€” 2022, AWS Certified Solutions Architect â€” Associate (Issued 2022), Microsoft Certified: Azure Developer Associate (Issued 2020), Google Cloud Professional (Cloud Engineer) â€” Issued 2023.",
+      "graphrag": {
+        "answer": "Certifications earned in the last 5 years (since 2021-01-31):\n\n- Google Cloud Professional (Cloud Engineer) — earned 2023  \n  - Earned by: Kimberly Young; Belinda Campbell",
+        "cypher_query": "",
+        "execution_time": 23.797693967819214,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.10416666666666667,
+          "quality_score": 0.10416666666666667
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, the certifications obtained in the last 5 years are:\n\n1. Google Cloud Professional (Cloud Engineer) — Issued 2023\n2. Google Cloud Professional — Data Engineer (Issued 2023)\n3. AWS Certified Solutions Architect — Associate (Issued 2020)\n4. Certified Kubernetes Administrator (CKA) (Issued 2022)\n\nNote: \"Scrum Master Certification (PSM I) — Scrum.org (2019)\" was issued prior to 2019 and is not within the last 5 years (assuming the current year is 2024).",
+        "chunks_retrieved": 5,
+        "execution_time": 1.4603993892669678,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": true,
+          "numerical_accuracy": null,
+          "completeness_score": 0.3958333333333333,
+          "quality_score": 0.3958333333333333
+        }
+      }
+    },
+    {
+      "question_index": 34,
+      "question": "Who has the longest tenure at a single company?",
+      "category": "temporal_reasoning",
+      "ground_truth": "William Beck",
+      "graphrag": {
+        "answer": "The longest single-company tenure found is:\n\n- Blake Kane — Meridian Labs  \n  - Start date: 2020-01-01  \n  - End date used: 2026-01-31 (current date used for ongoing role)  \n  - Tenure: approximately 6.09 years",
+        "cypher_query": "",
+        "execution_time": 36.664470911026,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, the person with the longest tenure at a single company is:\n\n**Full Stack Engineer — Meridian Systems**  \n**September 2017 – May 2021** (approximately 3 years and 9 months)\n\nThere is another role:\n**Backend Engineer — EchoWave Technologies**  \n**August 2018 – May 2021** (approximately 2 years and 10 months)\n\nAnd:\n**Full Stack Engineer — BlueMarsh Digital**  \n**July 2017 – December 2020** (approximately 3 years and 6 months)\n\nAnd:\n**Software Engineer — Blue Harbor Labs**  \n**May 2015 – August 2017** (approximately 2 years and 4 months)\n\nTherefore, **the longest single-company tenure visible is with Meridian Systems at about 3 years and 9 months**.",
+        "chunks_retrieved": 5,
+        "execution_time": 3.021080493927002,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 35,
+      "question": "Find people who changed careers after 2020",
+      "category": "temporal_reasoning",
+      "ground_truth": "Janet Malone, DVM, William Beck, Susan Lee, Belinda Campbell, Michelle Pollard",
+      "graphrag": {
+        "answer": "I looked for WORKED_AT or HOLDS_POSITION events with start_date on/after 2021-01-01 (i.e., career changes after 2020). The following people match:\n\n- Allison Petty  \n  - WORKED_AT: Northbridge Systems — start_date 2021-06-01, end_date: none  \n  - HOLDS_POSITION: Senior Backend Engineer — start_date 2021-06-01, end_date: none\n\n- Amy Patton  \n  - WORKED_AT: Blueharbor Technologies — start_date 2022-01-01, end_date: none  \n  - HOLDS_POSITION: Lead Backend Engineer — start_date 2022-01-01, end_date: none\n\n- Antonio Kelly  \n  - WORKED_AT: Crescent Dataworks — start_date 2021-06-01, end_date: none  \n  - HOLDS_POSITION: Senior Software Engineer — start_date 2021-06-01, end_date: none\n\n- Barbara Garcia  \n  - WORKED_AT: North Ridge Payments — start_date 2021-08-01, end_date: none\n\n- Becky Watson  \n  - WORKED_AT: North Meridian Labs — start_date 2022-01-01, end_date: none  \n  - HOLDS_POSITION: Senior Software Engineer — start_date 2022-01-01, end_date: none\n\n- Belinda Campbell  \n  - WORKED_AT: Meridian Data Labs — start_date 2022-05 (month-level), end_date: none\n\nNotes:\n- Definition used: a career change = new WORKED_AT or HOLDS_POSITION with start_date ≥ 2021-01-01.  \n- End dates marked \"none\" indicate ongoing roles (no end_date recorded).  \n- Some start dates are month-level (e.g., \"2022-05\"); I reported them as provided.",
+        "cypher_query": "",
+        "execution_time": 42.843801736831665,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.09090909090909091,
+          "quality_score": 0.09090909090909091
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, here’s what can be determined about career changes after 2020:\n\n1. **Full Stack Engineer — Meridian Systems**\n   - Worked from September 2017 – May 2021.\n   - NO explicit evidence of a career change after 2020 in the provided information.\n\n2. **Full Stack Engineer — Blue Harbor Media**\n   - Worked from June 2018 – December 2021.\n   - Overlaps with the latter part of the Meridian Systems role (ending May 2021). This could suggest a job change around mid-2021, but both are software engineering roles, so it is NOT a clear \"career change\", just possibly a change of employer.\n   \n3. **Aether Labs (2021–2023)**, **NovaScale Systems**, **E-commerce Platform**, **API Gateway**, etc.\n   - These projects appear to be post-2020, but all are related to software engineering or related technical roles.\n\n**Summary:**  \nBased on the visible context, there is **no clear evidence of anyone making a distinct \"career change\" (switching fields or professions) after 2020**. All roles and projects remain within software engineering, full stack, backend, and related technical tracks.\n\nIf you meant a change of employer rather than a change in career/field, the engineer associated with **Meridian Systems** seems to have moved to other projects/companies (e.g., Blue Harbor Media, Aether Labs) after 2021, but the function (software engineer) did not change. \n\n**If you have a different definition of \"career change\" or want to include role changes within software (e.g., moving from frontend to backend), please clarify.**  \nOtherwise, based on the provided context, **no one is shown to have changed careers after 2020**.",
+        "chunks_retrieved": 5,
+        "execution_time": 4.225489854812622,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 36,
+      "question": "Which candidates have the most recent work experience?",
+      "category": "temporal_reasoning",
+      "ground_truth": "Shannon White, Antonio Kelly, Susan Lee, Janet Malone DVM, Susan Day, John Williams, Joanne Murphy, William Beck, Barbara Garcia, Richard Savage, Jonathan Watson, Kimberly Young, Allison Petty, Megan Johnson, Kristen Adams, Steven Perez, Mary Ellis, Amy Patton, Daniel Barron, Pamela Stevenson, Robert Dean, Rebecca Smith, Mark Burns, Belinda Campbell, Blake Kane, Becky Watson, Michelle Pollard, Lindsey Norris, Carly Todd, Casey Hebert",
+      "graphrag": {
+        "answer": "Top candidates by most recent work experience (most recent date used: end_date if present, otherwise treated as ongoing and considered as 2026-01-31). All listed have their most recent role marked ongoing:\n\n1. Antonio Kelly — Crescent Dataworks — start: 2021-06-01 — end: ongoing (most recent: 2026-01-31)  \n2. Susan Lee — Northstar Analytics — start: 2021-04-01 — end: ongoing (most recent: 2026-01-31)  \n3. Janet Malone — Harborline Systems — start: 2021-01-01 — end: ongoing (most recent: 2026-01-31)  \n4. Susan Day — Meridian Data Systems — start: 2021-01-01 — end: ongoing (most recent: 2026-01-31)  \n5. John Williams — Cascade Systems — start: 2024-01-01 — end: ongoing (most recent: 2026-01-31)  \n6. Joanne Murphy — Meridian Payments — start: 2021-08-01 — end: ongoing (most recent: 2026-01-31)  \n7. William Beck — Harborbyte Labs — start: 2020-03-01 — end: ongoing (most recent: 2026-01-31)  \n8. Barbara Garcia — North Ridge Payments — start: 2021-08-01 — end: ongoing (most recent: 2026-01-31)  \n9. Richard Savage — Aurora Media Labs — start: 2021-06-01 — end: ongoing (most recent: 2026-01-31)  \n10. Jonathan Watson — North Ridge Systems — start: 2021-01-01 — end: ongoing (most recent: 2026-01-31)\n\nIf you’d like the full list beyond the top 10, or prefer sorting by actual start_date rather than most recent end_date, tell me which ordering you prefer.",
+        "cypher_query": "",
+        "execution_time": 21.918654441833496,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.1694915254237288,
+          "quality_score": 0.1694915254237288
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context from CVs, **there is insufficient information to determine which candidates have the most recent work experience**. The context details education, certifications, skills, and some project accomplishments, but does not specify employers, job titles, or employment dates.\n\nIf you need to identify candidates with the most recent work experience, please provide sections of the CVs that list employment history with corresponding years.",
+        "chunks_retrieved": 5,
+        "execution_time": 1.9248771667480469,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 37,
+      "question": "Find Python developers with AWS certifications who studied at universities",
+      "category": "complex_combinations",
+      "ground_truth": "Mary Ellis, Daniel Barron, Mark Burns, Casey Hebert",
+      "graphrag": {
+        "answer": "People who match all three criteria — Python skill, AWS certification, and have studied at a university:\n\n- Antonio Kelly  \n  - Years experience: 6  \n  - University: University Of Westbridge  \n  - Degree: (recorded degree not shown)  \n  - AWS certification(s): Aws Certified Solutions Architect — Associate  \n  - Python experience: intermediate\n\n- Mark Burns  \n  - Years experience: 11  \n  - University: Victoria Institute Of Technology  \n  - Degree: (recorded degree not shown)  \n  - AWS certification(s): Aws Certified Solutions Architect  \n  - Python experience: intermediate\n\n- Steven Perez  \n  - Years experience: 7  \n  - University: Riverview State University  \n  - Degree: (recorded degree not shown)  \n  - AWS certification(s): Aws Certified Solutions Architect — Professional  \n  - Python experience: intermediate",
+        "cypher_query": "",
+        "execution_time": 25.797064781188965,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.125,
+          "quality_score": 0.125
+        }
+      },
+      "naive_rag": {
+        "answer": "Based ONLY on the provided context, here are the Python developers with AWS certifications who studied at universities:\n\n1. **Candidate from Riverview State University**\n   - Python: Advanced\n   - AWS Certified Solutions Architect — Professional (active)\n   - Education: Bachelor of Science, Computer Science — Riverview State University\n\n2. **Candidate from Port Calebfurt University**\n   - Python: Not explicitly listed, but related skills (TypeScript, Java, Node.js, backend frameworks, test-driven development)\n   - AWS Certified Solutions Architect — Amazon Web Services (2020)\n   - Education: BSc (Hons) Computer Science — Port Calebfurt University\n\n3. **Candidate from Baldwinbury Institute of Technology**\n   - Python: Implied by experience (“built a lightweight model” for anomaly detection — likely involves Python; open-source fixes to FastAPI/Docker)\n   - Currently pursuing AWS Certified DevOps Engineer (in progress)\n   - Education: B.S. Computer Science — Baldwinbury Institute of Technology\n\nFrom the context, the first candidate (Riverview State University) has clear \"Advanced\" Python skill and an AWS certification.\n\n**Summary List:**\n\n1. Riverview State University — Python (Advanced), AWS Certified Solutions Architect — Professional\n2. Port Calebfurt University — AWS Certified Solutions Architect, likely Python experience based on backend and full-stack work\n3. Baldwinbury Institute of Technology — Pursuing AWS certification, Python likely (based on project description and open source contributions)\n\n**If exact direct evidence of Python expertise and AWS certification is required, only the candidate from Riverview State University fully meets both criteria from the provided context.** Others are close or implied but not directly specified.",
+        "chunks_retrieved": 5,
+        "execution_time": 3.288440465927124,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 38,
+      "question": "List all senior developers with both frontend and backend skills",
+      "category": "complex_combinations",
+      "ground_truth": "Shannon White, Richard Savage, Kimberly Young, Megan Johnson, Lindsey Norris, Blake Kane, Becky Watson, Susan Lee, Janet Malone, Pamela Stevenson, Jonathan Watson, Amy Patton",
+      "graphrag": {
+        "answer": "There are 10 senior developers who have both frontend and backend skills. Details:\n\n1. Allison Petty  \n   - Years experience: 6  \n   - Senior job title(s): Senior Backend Engineer  \n   - Frontend skills: JavaScript  \n   - Backend skills: Java, Node.js\n\n2. Amy Patton  \n   - Years experience: 7  \n   - Senior job title(s): Senior Data Engineer  \n   - Frontend skills: React, Angular, JavaScript  \n   - Backend skills: Node.js, Java, Go\n\n3. Antonio Kelly  \n   - Years experience: 6  \n   - Senior job title(s): Senior Software Engineer  \n   - Frontend skills: React  \n   - Backend skills: Python, Node.js\n\n4. Becky Watson  \n   - Years experience: 8  \n   - Senior job title(s): Senior Software Engineer  \n   - Frontend skills: Angular, TypeScript  \n   - Backend skills: Python, Java\n\n5. Belinda Campbell  \n   - Years experience: 9  \n   - Senior job title(s): Senior Backend Engineer  \n   - Frontend skills: TypeScript  \n   - Backend skills: Python, Node.js, Java\n\n6. Blake Kane  \n   - Years experience: 12  \n   - Senior job title(s): Senior Software Engineer  \n   - Frontend skills: Angular, TypeScript, JavaScript  \n   - Backend skills: Python\n\n7. Carly Todd  \n   - Years experience: (not specified)  \n   - Senior job title(s): Senior Software Engineer  \n   - Frontend skills: TypeScript, JavaScript  \n   - Backend skills: Python\n\n8. Joanne Murphy  \n   - Years experience: 9  \n   - Senior job title(s): Senior Backend Engineer  \n   - Frontend skills: TypeScript  \n   - Backend skills: Java, Go, Node.js\n\n9. John Williams  \n   - Years experience: 11  \n   - Senior job title(s): Senior Backend Engineer  \n   - Frontend skills: Angular, React  \n   - Backend skills: Go\n\n10. Jonathan Watson  \n    - Years experience: 12  \n    - Senior job title(s): Senior Software Engineer  \n    - Frontend skills: Angular, React  \n    - Backend skills: Go, Java\n\nIf you want these exported (CSV/JSON) or filtered by minimum years of experience or specific frontend/backend technologies, tell me which filter you’d like.",
+        "cypher_query": "",
+        "execution_time": 33.14312791824341,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.21739130434782608,
+          "quality_score": 0.21739130434782608
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, here are the senior developers who have both frontend and backend skills:\n\n---\n\n**1. Lindsey Norris**\n\n- **Role Level:** Suggests seniority (“8+ years of experience”, “architected and maintained”, “mentoring cross-functional teams”)\n- **Frontend Skills:** \n  - Expert FastAPI (although FastAPI is backend, see below)\n  - Expert React — designed component libraries, accessibility-first interfaces, reduced bundle size.\n- **Backend Skills:**\n  - Expert FastAPI — architected and maintained multiple high-throughput Python API services.\n  - Advanced Node.js — built event-driven services, background workers.\n- **Other:** Full-stack engineer and data scientist.\n\n---\n\n**2. Robert Dean**\n\n- **Role Level:** Senior Backend Engineer (explicitly “Senior” in job title)\n- **Frontend Skills:** Not clearly stated in the provided context. The description mainly discusses backend technologies (FastAPI, MongoDB, Redis, ML inference, microservices, production APIs), with no mention of frontend frameworks or frontend work.\n- **Backend Skills:** Advanced FastAPI, MongoDB, Redis, ML inference, Node.js (intermediate).\n\n**Conclusion:** Robert Dean is mainly a backend developer; there is no evidence of frontend skills in the visible context.\n\n---\n\n**Other Candidates in the Context Sections (unnamed):**\n\n- There is evidence of multiple backend (Java, Python, Go, Node.js, etc.) and frontend (Angular, Vue.js) skills in unnamed CVs:\n  - For example: “Angular (Advanced), Vue.js (Intermediate), Flask (Intermediate), FastAPI (Beginner)...”\n- However, without explicit seniority/job title or name, we cannot fully confirm if these are senior developers.\n\n---\n\n**Final List:**\n\n**Lindsey Norris** — Senior/full-stack engineer with both strong frontend (React) and backend (FastAPI, Node.js) skills.\n\n*No other clearly named senior developers with both frontend and backend skills are visible in the provided context.*\n\n---\n\n**If you need an approximate count including unnamed profiles, please specify.**",
+        "chunks_retrieved": 5,
+        "execution_time": 5.38370680809021,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.043478260869565216,
+          "quality_score": 0.043478260869565216
+        }
+      }
+    },
+    {
+      "question_index": 39,
+      "question": "Find people with machine learning skills who worked at tech companies",
+      "category": "complex_combinations",
+      "ground_truth": "Shannon White, Susan Lee, Janet Malone, Susan Day, John Williams, Richard Savage, Jonathan Watson, Kristen Adams, Steven Perez, Mary Ellis, Amy Patton, Daniel Barron, Pamela Stevenson, Rebecca Smith, Mark Burns, Belinda Campbell, Becky Watson, Michelle Pollard, Lindsey Norris, Carly Todd, Casey Hebert",
+      "graphrag": {
+        "answer": "There are 10 people who have Machine Learning skills and have worked at tech companies:\n\n- Amy Patton — 7 years — worked at: Meridian Analytics; Blueharbor Technologies; Novapayments  \n- Antonio Kelly — 6 years — worked at: Various Clients; Crescent Dataworks; Blueharbor Labs  \n- Becky Watson — 8 years — worked at: North Meridian Labs; Blue Harbor Media; Arcadia Healthtech  \n- Daniel Barron — 6 years — worked at: Various Clients; Cedarpay Inc.; Aurora Data Systems  \n- Janet Malone — years not specified — worked at: Harborline Systems; Vettech Labs; Bluemarsh Digital  \n- Kristen Adams — 9 years — worked at: Salient Commerce; Blue Harbor Systems; Orchid Labs  \n- Lindsey Norris — 8 years — worked at: Cascade Analytics; Riverforge Labs; Novascale Systems  \n- Mark Burns — 11 years — worked at: Blueharbor Technologies; Novagrid Labs; Harboredge Solutions  \n- Pamela Stevenson — 10 years — worked at: Blue Harbor Systems; Morganland Transit Authority; Aurora Data Labs  \n- Rebecca Smith — 10 years — worked at: Arbor Digital; Zephyr Data Labs; Harbortech Solutions\n\nEach person above is recorded with Machine Learning among their skills and has worked at one or more companies identified as tech/technology firms.",
+        "cypher_query": "",
+        "execution_time": 29.798712968826294,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.225,
+          "quality_score": 0.225
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided CV context, the following individuals have machine learning skills and have worked at tech companies:\n\n**Rebecca Smith**\n- Machine learning skills: Expert level in Machine Learning, including model building, feature engineering, productionization, monitoring.\n- Work at tech companies:\n  - Senior Machine Learning Engineer at Zephyr Data Labs (tech company; built ML pipelines, deployed inference services).\n  - Data Engineer / Software Developer at Cascade Analytics (tech company; designed ETL pipelines and feature stores for ML-driven fraud detection and customer segmentation).\n\nOther candidates or details about tech company employment cannot be determined from the current context. \n\n**Summary:**  \nRebecca Smith has machine learning skills and has worked at Zephyr Data Labs and Cascade Analytics, both tech companies.",
+        "chunks_retrieved": 5,
+        "execution_time": 3.25258207321167,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.025,
+          "quality_score": 0.025
+        }
+      }
+    },
+    {
+      "question_index": 40,
+      "question": "Identify candidates with both technical skills and business experience",
+      "category": "complex_combinations",
+      "ground_truth": "Shannon White, Susan Lee, Janet Malone DVM, Susan Day, John Williams, Joanne Murphy, William Beck, Barbara Garcia, Richard Savage, Kimberly Young, Allison Petty, Megan Johnson, Kristen Adams, Steven Perez, Mary Ellis, Amy Patton, Daniel Barron, Pamela Stevenson, Robert Dean, Rebecca Smith, Mark Burns, Belinda Campbell, Blake Kane, Becky Watson, Michelle Pollard, Lindsey Norris, Carly Todd, Casey Hebert.",
+      "graphrag": {
+        "answer": "People who have both technical skills and business experience (business experience shown via company industry):\n\n1. Joanne Murphy  \n   - Years experience: 9  \n   - Technical skills: Kubernetes, Java, Go, Node.js, AWS, Docker, TypeScript, Redis  \n   - Business job titles: (none recorded)  \n   - Business companies: Novacart (Industry: E-Commerce)\n\n2. Kristen Adams  \n   - Years experience: 9  \n   - Technical skills: MongoDB, C++, Redis, TypeScript, Machine Learning, React, Angular  \n   - Business job titles: (none recorded)  \n   - Business companies: Blue Harbor Systems (Industry: Enterprise Web Application)\n\n3. Robert Dean  \n   - Years experience: (not specified)  \n   - Technical skills: Redis, MongoDB, Machine Learning, Node.js  \n   - Business job titles: (none recorded)  \n   - Business companies: Atlas Retail Insights (Industry: Retail Insights)\n\n4. Kimberly Young  \n   - Years experience: 8  \n   - Technical skills: Data Science, CI/CD  \n   - Business job titles: (none recorded)  \n   - Business companies: Cedarline Labs (Industry: Retail); Northbridge Systems (Industry: Retail)\n\nIf you’d like, I can:\n- Expand the search to include more relaxed industry/jobtitle matching rules (e.g., include “payments”, “commerce”, “finance” company names), or  \n- Return full profiles for these candidates (complete skill lists, full work histories), or  \n- Export the results to CSV/JSON. Which would you prefer?",
+        "cypher_query": "",
+        "execution_time": 38.49202632904053,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.07142857142857142,
+          "quality_score": 0.07142857142857142
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context from the CVs, here’s what can be determined:\n\n**Technical Skills:**\n- All candidates listed possess substantial technical skills across programming languages (Java, Python, JavaScript, TypeScript, Node.js), frameworks (Angular, Vue.js, Flask, FastAPI), databases (PostgreSQL, MySQL, Redis, MongoDB), DevOps tools (Docker, Kubernetes, CI/CD), and cloud platforms (AWS, Azure, Google Cloud).\n- Machine Learning and Data Science skills appear for several candidates, alongside certifications in AWS, Azure, Google Cloud, and Docker.\n\n**Business Experience Indicators:**\n- One candidate describes a lead role in a \"Customer Analytics Web Application,\" directly working as lead engineer and ML integrator for an enterprise customer-facing portal. This project demonstrates practical business experience: building solutions for enterprise clients and integrating technical skill with business-oriented analytics.\n- Another candidate mentions mentoring, code reviews, contributing to office hours for system design, and running brown-bag presentations on topics like model interpretability and performance optimization. These tasks suggest business-facing and cross-functional skills, particularly through communication, training, and supporting business needs with technical solutions.\n- Mentoring bootcamp participants, running office-hours on system design and MongoDB schema patterns, and contributing to open-source efficiency for analytics libraries suggest business exposure and support roles in organizational or community development.\n- Bachelor of Science in Computer Science with a focus on applied machine learning and a senior project related to recommender systems for library networks may also reflect business-relevant experiences.\n\n**Summary:**\n- The candidate responsible for the \"Customer Analytics Web Application\" as lead engineer and ML integrator **clearly has both technical skills and direct business experience**.\n- Candidates mentioning mentoring (internal brown-bags, bootcamp office hours) and system design support have **technical and business-facing skills**, though project specifics are less explicitly business-driven than the lead engineer example.\n- All candidates seem to have some crossover of technical and business experience, but the **strongest dual profile is the candidate with the enterprise customer-facing analytics portal project** and leadership in mentoring, technical communication, and supporting business success.\n\n**Limitations:**  \nThe context provided does not include full CVs or complete work histories; business experience is inferred from project leadership, client-oriented engineering, mentoring, training, and communication roles as described. If you need names or more explicit job titles, please provide the relevant sections.",
+        "chunks_retrieved": 5,
+        "execution_time": 5.573435306549072,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    },
+    {
+      "question_index": 41,
+      "question": "Find full-stack developers with startup experience and advanced degrees",
+      "category": "complex_combinations",
+      "ground_truth": "None",
+      "graphrag": {
+        "answer": "There are 0 people in the database who are full‑stack developers with startup experience and advanced degrees (Master’s or higher).",
+        "cypher_query": "",
+        "execution_time": 21.2641761302948,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, I do not see any individual who meets all three criteria:\n\n1. **Full-stack developer** (explicit or clear from job descriptions/responsibilities)\n2. **Startup experience** (experience at startups or small/new companies)\n3. **Advanced degree** (explicitly listed, e.g., MSc, PhD, etc.)\n\n**Analysis:**\n\n- One candidate (from Meridian Systems/Full Stack Engineer) is described as a \"Full Stack Engineer,\" involved in end-to-end delivery and both frontend and backend work. However, their education is listed as a **B.Sc. in Computer Science** (University of East Melinda, 2012 – 2016), which is a bachelor's degree, not an advanced degree.\n- Kimberly Young is a \"DevOps Engineer & Full-Stack Developer,\" with a focus on DevOps and full-stack development, but no mention of an advanced degree is present in the context. No explicit startup experience is noted either.\n\n**Conclusion:**  \n**There are no full-stack developers in the provided context with both startup experience and advanced degrees.** If you have more CVs or further context, let me know—based on what is shown, none currently fit all three criteria.",
+        "chunks_retrieved": 5,
+        "execution_time": 3.246046543121338,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": true,
+          "numerical_accuracy": null,
+          "completeness_score": 1.0,
+          "quality_score": 1.0
+        }
+      }
+    },
+    {
+      "question_index": 42,
+      "question": "List all candidates suitable for a DevOps role based on their skills and experience",
+      "category": "complex_combinations",
+      "ground_truth": "Kimberly Young, Blake Kane, Lindsey Norris, Carly Todd, Casey Hebert",
+      "graphrag": {
+        "answer": "There are 10 candidates identified as suitable for a DevOps role (have one or more DevOps/cloud/tooling skills):\n\n- Becky Watson — 8 years — Matching skills: CI/CD, AWS, Kubernetes, Docker  \n- Joanne Murphy — 9 years — Matching skills: Kubernetes, AWS, Docker, Observability  \n- Belinda Campbell — 9 years — Matching skills: Kubernetes, AWS, Docker  \n- Mary Ellis — 9 years — Matching skills: Docker, AWS, Kubernetes  \n- Daniel Barron — 6 years — Matching skills: Kubernetes, Docker, AWS  \n- Antonio Kelly — 6 years — Matching skills: Kubernetes, Docker, Observability  \n- Carly Todd — years not specified — Matching skills: Docker, Kubernetes  \n- Kimberly Young — 8 years — Matching skills: Observability, DevOps, CI/CD  \n- Lindsey Norris — 8 years — Matching skills: DevOps, CI/CD, Observability  \n- Amy Patton — 7 years — Matching skills: AWS, Docker\n\nIf you want, I can export this list (CSV/JSON), filter by minimum years of experience, or show full profiles for any of these candidates.",
+        "cypher_query": "",
+        "execution_time": 31.541528701782227,
+        "success": "success",
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.3,
+          "quality_score": 0.3
+        }
+      },
+      "naive_rag": {
+        "answer": "Based on the provided context, the following candidates appear suitable for a DevOps role, based on their listed skills and experience:\n\n---\n\n**Candidate 1:**  \n- **Skills:**  \n  - DevOps (Advanced)  \n  - Kubernetes (Certified Kubernetes Administrator, CKA)  \n  - CI/CD & Automation: Jenkins (Advanced), Terraform, GitOps  \n  - Git (Intermediate)  \n  - Docker  \n  - Monitoring / Observability: Prometheus, Grafana, ELK  \n  - Cloud: Google Cloud Platform (Google Cloud Professional), GKE, IAM, cost optimization  \n- **Certifications:**  \n  - Certified Kubernetes Administrator (CKA), 2022  \n  - Google Cloud Professional (2021/2023: both Data Engineer and Cloud Engineer roles)  \n  - AWS Certified Solutions Architect — Associate (2020)  \n- **Other:**  \n  - System design, performance tuning, observability  \n  - Practical experience in production environments\n\n---\n\n**Candidate 2:**  \n- **Skills:**  \n  - Git (Beginner, but daily user - branches, PRs, merges, improving workflow knowledge)  \n  - Docker  \n  - Prometheus/Grafana  \n  - CI/CD  \n  - Performance tuning, system observability  \n- **Note:**  \n  - May have less advanced Git skills, but actively improving  \n  - Backend focus and API/system skills\n\n---\n\n**Candidate 3:**  \n- **Skills:**  \n  - Git (Advanced)  \n  - Kubernetes (Intermediate)  \n- **DevOps & Platform Skills**  \n  - CI/CD: Jenkins (Expert), GitHub Actions, Docker  \n  - Cloud: Google Cloud Platform (GCP), managed Kubernetes  \n- **Certifications:**  \n  - Scrum Master Certification (CSM)  \n- **Other:**  \n  - Practical experience in shipping reliable systems, backend tooling, productionization\n\n---\n\n**Summary:**  \nThe most suitable candidates for a DevOps role, based on the visible context, are:\n\n1. **Candidate 1**: Advanced DevOps skillset, advanced CI/CD tools, certified in Kubernetes, GCP, and AWS.\n2. **Candidate 3**: Advanced Git, Jenkins (Expert), Docker, intermediate Kubernetes, and cloud experience.\n3. **Candidate 2**: Has DevOps-related experience, but lower stated skill in Git; still actively developing these skills and using relevant tools.\n\n**Note:** All details above are compiled from the visible CV context. If more CVs were intended to be included or if applicant names are required, please provide further context.",
+        "chunks_retrieved": 5,
+        "execution_time": 5.174572706222534,
+        "success": true,
+        "evaluation": {
+          "exact_match": false,
+          "contains_key_info": false,
+          "numerical_accuracy": null,
+          "completeness_score": 0.0,
+          "quality_score": 0.0
+        }
+      }
+    }
+  ],
+  "summary": {
+    "overall_performance": {
+      "graphrag_wins": 21,
+      "naive_rag_wins": 4,
+      "ties": 17,
+      "graphrag_win_rate": 0.5,
+      "naive_rag_win_rate": 0.09523809523809523
+    },
+    "quality_scores": {
+      "graphrag_avg": 0.12730181383947825,
+      "naive_rag_avg": 0.04929542609762385,
+      "graphrag_median": 0.07881773399014778,
+      "naive_rag_median": 0.0
+    },
+    "category_breakdown": {
+      "counting": {
+        "total": 6,
+        "graph_wins": 0,
+        "naive_wins": 0,
+        "ties": 6
+      },
+      "filtering": {
+        "total": 6,
+        "graph_wins": 4,
+        "naive_wins": 0,
+        "ties": 2
+      },
+      "aggregation": {
+        "total": 6,
+        "graph_wins": 2,
+        "naive_wins": 1,
+        "ties": 3
+      },
+      "sorting": {
+        "total": 6,
+        "graph_wins": 3,
+        "naive_wins": 0,
+        "ties": 3
+      },
+      "multi_hop_reasoning": {
+        "total": 6,
+        "graph_wins": 4,
+        "naive_wins": 1,
+        "ties": 1
+      },
+      "temporal_reasoning": {
+        "total": 6,
+        "graph_wins": 3,
+        "naive_wins": 1,
+        "ties": 2
+      },
+      "complex_combinations": {
+        "total": 6,
+        "graph_wins": 5,
+        "naive_wins": 1,
+        "ties": 0
+      }
+    }
+  }
+}
